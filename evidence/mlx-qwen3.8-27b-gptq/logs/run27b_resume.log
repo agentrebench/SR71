@@ -1,0 +1,28 @@
+layers=64
+resuming at layer 41
+layer 41 lin  rel_err=0.0451   256.9s  peak=13.6GB
+layer 42 lin  rel_err=0.0457   301.9s  peak=13.6GB
+layer 43 attn rel_err=0.0403   375.8s  peak=13.6GB
+layer 44 lin  rel_err=0.0470   580.5s  peak=13.6GB
+layer 45 lin  rel_err=0.0443  1315.8s  peak=13.6GB
+layer 46 lin  rel_err=0.0485   880.5s  peak=13.6GB
+layer 47 attn rel_err=0.0427  1981.7s  peak=13.6GB
+layer 48 lin  rel_err=0.0517  3967.6s  peak=13.6GB
+layer 49 lin  rel_err=0.0578   360.6s  peak=13.6GB
+layer 50 lin  rel_err=0.0668  2792.0s  peak=13.6GB
+layer 51 attn rel_err=0.0579  3898.7s  peak=13.6GB
+layer 52 lin  rel_err=0.0604  3801.4s  peak=13.6GB
+layer 53 lin  rel_err=0.0582  5628.5s  peak=13.6GB
+layer 54 lin  rel_err=0.0573  2736.6s  peak=13.6GB
+layer 55 attn rel_err=0.0476   259.8s  peak=13.6GB
+layer 56 lin  rel_err=0.0515   278.3s  peak=13.6GB
+layer 57 lin  rel_err=0.0497   355.2s  peak=13.6GB
+layer 58 lin  rel_err=0.0524   437.5s  peak=13.6GB
+layer 59 attn rel_err=0.0495   104.6s  peak=13.6GB
+layer 60 lin  rel_err=0.0546   109.4s  peak=13.6GB
+layer 61 lin  rel_err=0.0543   107.3s  peak=13.6GB
+layer 62 lin  rel_err=0.0635   106.0s  peak=13.6GB
+layer 63 attn rel_err=0.0492   101.9s  peak=13.6GB
+lm_head done 164.6s
+total quantized bytes: 12.313 GB over 1847 tensors
+saved Qwen3.8-27B-mlx-gptq-r12

@@ -1,0 +1,34 @@
+=== Qwen3.8-27B-mlx-gptq-r12 arc_challenge Sun Aug 16 13:17:12 CDT 2026
+    "alias": "arc_challenge",
+    "acc,none": 0.5614334470989761,
+    "acc_stderr,none": 0.014500682618212822,
+    "acc_norm,none": 0.5802047781569966,
+    "acc_norm_stderr,none": 0.014422181226303012
+=== Qwen3.8-27B-mlx-gptq-r12 hellaswag Sun Aug 16 13:39:59 CDT 2026
+    "alias": "hellaswag",
+    "acc,none": 0.582,
+    "acc_stderr,none": 0.022080014812228193,
+    "acc_norm,none": 0.744,
+    "acc_norm_stderr,none": 0.019536923574747664
+=== Qwen3.8-27B-mlx-gptq-r12 winogrande Sun Aug 16 13:55:03 CDT 2026
+    "alias": "winogrande",
+    "acc,none": 0.776,
+    "acc_stderr,none": 0.01866399446471086
+=== Qwen3.8-27B-mlx-gptq-r12 mmlu Sun Aug 16 14:03:41 CDT 2026
+    "acc,none": 0.7,
+    "acc,none": 0.8,
+    "acc,none": 0.9,
+    "acc,none": 0.9,
+=== Qwen3.8-27B-mlx-gptq-r12 gsm8k Sun Aug 16 14:13:22 CDT 2026
+=== Qwen3.8-27B-mlx-gptq-r12 arc already done
+=== Qwen3.8-27B-mlx-gptq-r12 hs already done
+=== Qwen3.8-27B-mlx-gptq-r12 wg already done
+=== Qwen3.8-27B-mlx-gptq-r12 mmlu already done
+run:2: no matches found: bench/Qwen3.8-27B-mlx-gptq-r12/gsm/eval_*
+=== Qwen3.8-27B-mlx-gptq-r12 gsm Sun Aug 16 14:22:38 CDT 2026
+    "alias": "gsm8k",
+    "exact_match,strict-match": 0.82,
+    "exact_match_stderr,strict-match": 0.05488392203513869,
+    "exact_match,flexible-extract": 0.84,
+    "exact_match_stderr,flexible-extract": 0.052372293656638154
+=== SUITE DONE Sun Aug 16 14:32:50 CDT 2026

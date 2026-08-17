@@ -1,0 +1,6847 @@
+{
+ "layers": {
+  "0": {
+   "rel_out_err": 0.021538443863391876,
+   "sec": 119.3,
+   "linears": {
+    "linear_attn.in_proj_qkv": {
+     "bits": 3,
+     "shape": [
+      10240,
+      5120
+     ],
+     "gptq_loss": 9216697.0,
+     "sec": 7.4
+    },
+    "linear_attn.in_proj_z": {
+     "bits": 3,
+     "shape": [
+      6144,
+      5120
+     ],
+     "gptq_loss": 5860403.0,
+     "sec": 4.1
+    },
+    "linear_attn.in_proj_b": {
+     "bits": 8,
+     "shape": [
+      48,
+      5120
+     ],
+     "gptq_loss": 15.82785701751709,
+     "sec": 0.5
+    },
+    "linear_attn.in_proj_a": {
+     "bits": 8,
+     "shape": [
+      48,
+      5120
+     ],
+     "gptq_loss": 61.86967849731445,
+     "sec": 0.4
+    },
+    "linear_attn.out_proj": {
+     "bits": 3,
+     "shape": [
+      5120,
+      6144
+     ],
+     "gptq_loss": 2894.73046875,
+     "sec": 4.4
+    },
+    "mlp.gate_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 55608.0546875,
+     "sec": 12.5
+    },
+    "mlp.down_proj": {
+     "bits": 3,
+     "shape": [
+      5120,
+      17408
+     ],
+     "gptq_loss": 585.3489990234375,
+     "sec": 29.9
+    },
+    "mlp.up_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 51294.84375,
+     "sec": 10.8
+    }
+   }
+  },
+  "1": {
+   "rel_out_err": 0.016249874606728554,
+   "sec": 118.9,
+   "linears": {
+    "linear_attn.in_proj_qkv": {
+     "bits": 3,
+     "shape": [
+      10240,
+      5120
+     ],
+     "gptq_loss": 352827.25,
+     "sec": 7.7
+    },
+    "linear_attn.in_proj_z": {
+     "bits": 3,
+     "shape": [
+      6144,
+      5120
+     ],
+     "gptq_loss": 217833.953125,
+     "sec": 3.7
+    },
+    "linear_attn.in_proj_b": {
+     "bits": 8,
+     "shape": [
+      48,
+      5120
+     ],
+     "gptq_loss": 2.9379048347473145,
+     "sec": 0.5
+    },
+    "linear_attn.in_proj_a": {
+     "bits": 8,
+     "shape": [
+      48,
+      5120
+     ],
+     "gptq_loss": 4.317099571228027,
+     "sec": 0.4
+    },
+    "linear_attn.out_proj": {
+     "bits": 3,
+     "shape": [
+      5120,
+      6144
+     ],
+     "gptq_loss": 1533.57568359375,
+     "sec": 4.4
+    },
+    "mlp.gate_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 122591.265625,
+     "sec": 11.1
+    },
+    "mlp.down_proj": {
+     "bits": 3,
+     "shape": [
+      5120,
+      17408
+     ],
+     "gptq_loss": 1058.492431640625,
+     "sec": 27.8
+    },
+    "mlp.up_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 116622.84375,
+     "sec": 10.7
+    }
+   }
+  },
+  "2": {
+   "rel_out_err": 0.028943676501512527,
+   "sec": 115.0,
+   "linears": {
+    "linear_attn.in_proj_qkv": {
+     "bits": 3,
+     "shape": [
+      10240,
+      5120
+     ],
+     "gptq_loss": 607552.875,
+     "sec": 7.8
+    },
+    "linear_attn.in_proj_z": {
+     "bits": 3,
+     "shape": [
+      6144,
+      5120
+     ],
+     "gptq_loss": 374736.78125,
+     "sec": 3.7
+    },
+    "linear_attn.in_proj_b": {
+     "bits": 8,
+     "shape": [
+      48,
+      5120
+     ],
+     "gptq_loss": 5.296085357666016,
+     "sec": 0.5
+    },
+    "linear_attn.in_proj_a": {
+     "bits": 8,
+     "shape": [
+      48,
+      5120
+     ],
+     "gptq_loss": 9.707831382751465,
+     "sec": 0.4
+    },
+    "linear_attn.out_proj": {
+     "bits": 3,
+     "shape": [
+      5120,
+      6144
+     ],
+     "gptq_loss": 2980.541748046875,
+     "sec": 4.3
+    },
+    "mlp.gate_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 243686.171875,
+     "sec": 11.3
+    },
+    "mlp.down_proj": {
+     "bits": 3,
+     "shape": [
+      5120,
+      17408
+     ],
+     "gptq_loss": 3526.880859375,
+     "sec": 27.7
+    },
+    "mlp.up_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 229173.78125,
+     "sec": 9.7
+    }
+   }
+  },
+  "3": {
+   "rel_out_err": 0.01583060249686241,
+   "sec": 117.2,
+   "linears": {
+    "self_attn.q_proj": {
+     "bits": 4,
+     "shape": [
+      12288,
+      5120
+     ],
+     "gptq_loss": 1413631.125,
+     "sec": 7.6
+    },
+    "self_attn.k_proj": {
+     "bits": 4,
+     "shape": [
+      1024,
+      5120
+     ],
+     "gptq_loss": 107682.171875,
+     "sec": 1.0
+    },
+    "self_attn.v_proj": {
+     "bits": 4,
+     "shape": [
+      1024,
+      5120
+     ],
+     "gptq_loss": 112137.2265625,
+     "sec": 0.9
+    },
+    "self_attn.o_proj": {
+     "bits": 4,
+     "shape": [
+      5120,
+      6144
+     ],
+     "gptq_loss": 538.1780395507812,
+     "sec": 3.8
+    },
+    "mlp.gate_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 300327.15625,
+     "sec": 11.4
+    },
+    "mlp.down_proj": {
+     "bits": 3,
+     "shape": [
+      5120,
+      17408
+     ],
+     "gptq_loss": 3449.81787109375,
+     "sec": 31.2
+    },
+    "mlp.up_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 288525.75,
+     "sec": 11.2
+    }
+   }
+  },
+  "4": {
+   "rel_out_err": 0.021852731704711914,
+   "sec": 118.5,
+   "linears": {
+    "linear_attn.in_proj_qkv": {
+     "bits": 3,
+     "shape": [
+      10240,
+      5120
+     ],
+     "gptq_loss": 950970.5625,
+     "sec": 7.9
+    },
+    "linear_attn.in_proj_z": {
+     "bits": 3,
+     "shape": [
+      6144,
+      5120
+     ],
+     "gptq_loss": 609595.125,
+     "sec": 3.7
+    },
+    "linear_attn.in_proj_b": {
+     "bits": 8,
+     "shape": [
+      48,
+      5120
+     ],
+     "gptq_loss": 8.722297668457031,
+     "sec": 0.5
+    },
+    "linear_attn.in_proj_a": {
+     "bits": 8,
+     "shape": [
+      48,
+      5120
+     ],
+     "gptq_loss": 14.797201156616211,
+     "sec": 0.4
+    },
+    "linear_attn.out_proj": {
+     "bits": 3,
+     "shape": [
+      5120,
+      6144
+     ],
+     "gptq_loss": 4251.8251953125,
+     "sec": 4.3
+    },
+    "mlp.gate_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 414961.21875,
+     "sec": 10.9
+    },
+    "mlp.down_proj": {
+     "bits": 3,
+     "shape": [
+      5120,
+      17408
+     ],
+     "gptq_loss": 4783.0234375,
+     "sec": 30.6
+    },
+    "mlp.up_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 398923.21875,
+     "sec": 11.1
+    }
+   }
+  },
+  "5": {
+   "rel_out_err": 0.024314159527420998,
+   "sec": 118.0,
+   "linears": {
+    "linear_attn.in_proj_qkv": {
+     "bits": 3,
+     "shape": [
+      10240,
+      5120
+     ],
+     "gptq_loss": 1241456.5,
+     "sec": 8.5
+    },
+    "linear_attn.in_proj_z": {
+     "bits": 3,
+     "shape": [
+      6144,
+      5120
+     ],
+     "gptq_loss": 838015.3125,
+     "sec": 4.0
+    },
+    "linear_attn.in_proj_b": {
+     "bits": 8,
+     "shape": [
+      48,
+      5120
+     ],
+     "gptq_loss": 9.727170944213867,
+     "sec": 0.7
+    },
+    "linear_attn.in_proj_a": {
+     "bits": 8,
+     "shape": [
+      48,
+      5120
+     ],
+     "gptq_loss": 15.715662002563477,
+     "sec": 0.5
+    },
+    "linear_attn.out_proj": {
+     "bits": 3,
+     "shape": [
+      5120,
+      6144
+     ],
+     "gptq_loss": 6073.63037109375,
+     "sec": 4.6
+    },
+    "mlp.gate_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 550045.625,
+     "sec": 11.4
+    },
+    "mlp.down_proj": {
+     "bits": 3,
+     "shape": [
+      5120,
+      17408
+     ],
+     "gptq_loss": 8141.1923828125,
+     "sec": 28.9
+    },
+    "mlp.up_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 517907.125,
+     "sec": 10.1
+    }
+   }
+  },
+  "6": {
+   "rel_out_err": 0.027882080525159836,
+   "sec": 115.1,
+   "linears": {
+    "linear_attn.in_proj_qkv": {
+     "bits": 3,
+     "shape": [
+      10240,
+      5120
+     ],
+     "gptq_loss": 1837895.25,
+     "sec": 7.5
+    },
+    "linear_attn.in_proj_z": {
+     "bits": 3,
+     "shape": [
+      6144,
+      5120
+     ],
+     "gptq_loss": 1174411.75,
+     "sec": 3.8
+    },
+    "linear_attn.in_proj_b": {
+     "bits": 8,
+     "shape": [
+      48,
+      5120
+     ],
+     "gptq_loss": 14.850555419921875,
+     "sec": 0.5
+    },
+    "linear_attn.in_proj_a": {
+     "bits": 8,
+     "shape": [
+      48,
+      5120
+     ],
+     "gptq_loss": 21.53201675415039,
+     "sec": 0.4
+    },
+    "linear_attn.out_proj": {
+     "bits": 3,
+     "shape": [
+      5120,
+      6144
+     ],
+     "gptq_loss": 8154.681640625,
+     "sec": 4.4
+    },
+    "mlp.gate_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 696333.5,
+     "sec": 11.2
+    },
+    "mlp.down_proj": {
+     "bits": 3,
+     "shape": [
+      5120,
+      17408
+     ],
+     "gptq_loss": 11822.7578125,
+     "sec": 28.1
+    },
+    "mlp.up_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 648700.0,
+     "sec": 11.8
+    }
+   }
+  },
+  "7": {
+   "rel_out_err": 0.02044888585805893,
+   "sec": 110.8,
+   "linears": {
+    "self_attn.q_proj": {
+     "bits": 4,
+     "shape": [
+      12288,
+      5120
+     ],
+     "gptq_loss": 1240328.25,
+     "sec": 6.9
+    },
+    "self_attn.k_proj": {
+     "bits": 4,
+     "shape": [
+      1024,
+      5120
+     ],
+     "gptq_loss": 100162.3671875,
+     "sec": 0.9
+    },
+    "self_attn.v_proj": {
+     "bits": 4,
+     "shape": [
+      1024,
+      5120
+     ],
+     "gptq_loss": 100722.09375,
+     "sec": 0.9
+    },
+    "self_attn.o_proj": {
+     "bits": 4,
+     "shape": [
+      5120,
+      6144
+     ],
+     "gptq_loss": 1217.974365234375,
+     "sec": 4.4
+    },
+    "mlp.gate_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 758064.875,
+     "sec": 10.8
+    },
+    "mlp.down_proj": {
+     "bits": 3,
+     "shape": [
+      5120,
+      17408
+     ],
+     "gptq_loss": 12724.4453125,
+     "sec": 28.5
+    },
+    "mlp.up_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 705859.25,
+     "sec": 10.4
+    }
+   }
+  },
+  "8": {
+   "rel_out_err": 0.023810481652617455,
+   "sec": 117.5,
+   "linears": {
+    "linear_attn.in_proj_qkv": {
+     "bits": 3,
+     "shape": [
+      10240,
+      5120
+     ],
+     "gptq_loss": 1814607.375,
+     "sec": 7.9
+    },
+    "linear_attn.in_proj_z": {
+     "bits": 3,
+     "shape": [
+      6144,
+      5120
+     ],
+     "gptq_loss": 1161769.25,
+     "sec": 3.8
+    },
+    "linear_attn.in_proj_b": {
+     "bits": 8,
+     "shape": [
+      48,
+      5120
+     ],
+     "gptq_loss": 11.297992706298828,
+     "sec": 0.5
+    },
+    "linear_attn.in_proj_a": {
+     "bits": 8,
+     "shape": [
+      48,
+      5120
+     ],
+     "gptq_loss": 17.87902069091797,
+     "sec": 0.4
+    },
+    "linear_attn.out_proj": {
+     "bits": 3,
+     "shape": [
+      5120,
+      6144
+     ],
+     "gptq_loss": 11506.1171875,
+     "sec": 4.2
+    },
+    "mlp.gate_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 809981.5,
+     "sec": 11.1
+    },
+    "mlp.down_proj": {
+     "bits": 3,
+     "shape": [
+      5120,
+      17408
+     ],
+     "gptq_loss": 13888.673828125,
+     "sec": 31.6
+    },
+    "mlp.up_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 760991.75,
+     "sec": 10.7
+    }
+   }
+  },
+  "9": {
+   "rel_out_err": 0.02207024022936821,
+   "sec": 117.2,
+   "linears": {
+    "linear_attn.in_proj_qkv": {
+     "bits": 3,
+     "shape": [
+      10240,
+      5120
+     ],
+     "gptq_loss": 1806230.0,
+     "sec": 7.8
+    },
+    "linear_attn.in_proj_z": {
+     "bits": 3,
+     "shape": [
+      6144,
+      5120
+     ],
+     "gptq_loss": 1156940.375,
+     "sec": 3.7
+    },
+    "linear_attn.in_proj_b": {
+     "bits": 8,
+     "shape": [
+      48,
+      5120
+     ],
+     "gptq_loss": 14.356430053710938,
+     "sec": 0.5
+    },
+    "linear_attn.in_proj_a": {
+     "bits": 8,
+     "shape": [
+      48,
+      5120
+     ],
+     "gptq_loss": 19.472007751464844,
+     "sec": 0.4
+    },
+    "linear_attn.out_proj": {
+     "bits": 3,
+     "shape": [
+      5120,
+      6144
+     ],
+     "gptq_loss": 11548.591796875,
+     "sec": 4.1
+    },
+    "mlp.gate_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 847814.625,
+     "sec": 11.0
+    },
+    "mlp.down_proj": {
+     "bits": 3,
+     "shape": [
+      5120,
+      17408
+     ],
+     "gptq_loss": 14668.2080078125,
+     "sec": 28.4
+    },
+    "mlp.up_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 801721.125,
+     "sec": 9.7
+    }
+   }
+  },
+  "10": {
+   "rel_out_err": 0.021477850154042244,
+   "sec": 124.5,
+   "linears": {
+    "linear_attn.in_proj_qkv": {
+     "bits": 3,
+     "shape": [
+      10240,
+      5120
+     ],
+     "gptq_loss": 1810364.75,
+     "sec": 8.0
+    },
+    "linear_attn.in_proj_z": {
+     "bits": 3,
+     "shape": [
+      6144,
+      5120
+     ],
+     "gptq_loss": 1118478.0,
+     "sec": 3.9
+    },
+    "linear_attn.in_proj_b": {
+     "bits": 8,
+     "shape": [
+      48,
+      5120
+     ],
+     "gptq_loss": 11.677385330200195,
+     "sec": 0.5
+    },
+    "linear_attn.in_proj_a": {
+     "bits": 8,
+     "shape": [
+      48,
+      5120
+     ],
+     "gptq_loss": 18.420331954956055,
+     "sec": 0.4
+    },
+    "linear_attn.out_proj": {
+     "bits": 3,
+     "shape": [
+      5120,
+      6144
+     ],
+     "gptq_loss": 13225.076171875,
+     "sec": 4.4
+    },
+    "mlp.gate_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 838441.875,
+     "sec": 11.5
+    },
+    "mlp.down_proj": {
+     "bits": 3,
+     "shape": [
+      5120,
+      17408
+     ],
+     "gptq_loss": 15466.3291015625,
+     "sec": 33.8
+    },
+    "mlp.up_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 797576.8125,
+     "sec": 11.4
+    }
+   }
+  },
+  "11": {
+   "rel_out_err": 0.015845250338315964,
+   "sec": 114.8,
+   "linears": {
+    "self_attn.q_proj": {
+     "bits": 4,
+     "shape": [
+      12288,
+      5120
+     ],
+     "gptq_loss": 966475.8125,
+     "sec": 8.3
+    },
+    "self_attn.k_proj": {
+     "bits": 4,
+     "shape": [
+      1024,
+      5120
+     ],
+     "gptq_loss": 82662.234375,
+     "sec": 1.1
+    },
+    "self_attn.v_proj": {
+     "bits": 4,
+     "shape": [
+      1024,
+      5120
+     ],
+     "gptq_loss": 78517.09375,
+     "sec": 0.9
+    },
+    "self_attn.o_proj": {
+     "bits": 4,
+     "shape": [
+      5120,
+      6144
+     ],
+     "gptq_loss": 1859.345458984375,
+     "sec": 4.4
+    },
+    "mlp.gate_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 856445.5,
+     "sec": 11.0
+    },
+    "mlp.down_proj": {
+     "bits": 3,
+     "shape": [
+      5120,
+      17408
+     ],
+     "gptq_loss": 16832.529296875,
+     "sec": 28.0
+    },
+    "mlp.up_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 817496.9375,
+     "sec": 10.5
+    }
+   }
+  },
+  "12": {
+   "rel_out_err": 0.02003539726138115,
+   "sec": 116.5,
+   "linears": {
+    "linear_attn.in_proj_qkv": {
+     "bits": 3,
+     "shape": [
+      10240,
+      5120
+     ],
+     "gptq_loss": 1918551.0,
+     "sec": 7.9
+    },
+    "linear_attn.in_proj_z": {
+     "bits": 3,
+     "shape": [
+      6144,
+      5120
+     ],
+     "gptq_loss": 1217994.375,
+     "sec": 3.8
+    },
+    "linear_attn.in_proj_b": {
+     "bits": 8,
+     "shape": [
+      48,
+      5120
+     ],
+     "gptq_loss": 12.161860466003418,
+     "sec": 0.5
+    },
+    "linear_attn.in_proj_a": {
+     "bits": 8,
+     "shape": [
+      48,
+      5120
+     ],
+     "gptq_loss": 18.279407501220703,
+     "sec": 0.5
+    },
+    "linear_attn.out_proj": {
+     "bits": 3,
+     "shape": [
+      5120,
+      6144
+     ],
+     "gptq_loss": 18851.142578125,
+     "sec": 4.7
+    },
+    "mlp.gate_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 875841.75,
+     "sec": 10.8
+    },
+    "mlp.down_proj": {
+     "bits": 3,
+     "shape": [
+      5120,
+      17408
+     ],
+     "gptq_loss": 19224.43359375,
+     "sec": 30.7
+    },
+    "mlp.up_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 835255.0,
+     "sec": 10.3
+    }
+   }
+  },
+  "13": {
+   "rel_out_err": 0.019606593996286392,
+   "sec": 115.4,
+   "linears": {
+    "linear_attn.in_proj_qkv": {
+     "bits": 3,
+     "shape": [
+      10240,
+      5120
+     ],
+     "gptq_loss": 1982585.0,
+     "sec": 8.6
+    },
+    "linear_attn.in_proj_z": {
+     "bits": 3,
+     "shape": [
+      6144,
+      5120
+     ],
+     "gptq_loss": 1207398.875,
+     "sec": 4.1
+    },
+    "linear_attn.in_proj_b": {
+     "bits": 8,
+     "shape": [
+      48,
+      5120
+     ],
+     "gptq_loss": 13.627881050109863,
+     "sec": 0.5
+    },
+    "linear_attn.in_proj_a": {
+     "bits": 8,
+     "shape": [
+      48,
+      5120
+     ],
+     "gptq_loss": 18.234416961669922,
+     "sec": 0.4
+    },
+    "linear_attn.out_proj": {
+     "bits": 3,
+     "shape": [
+      5120,
+      6144
+     ],
+     "gptq_loss": 19089.61328125,
+     "sec": 4.4
+    },
+    "mlp.gate_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 928029.0,
+     "sec": 10.6
+    },
+    "mlp.down_proj": {
+     "bits": 3,
+     "shape": [
+      5120,
+      17408
+     ],
+     "gptq_loss": 21414.52734375,
+     "sec": 29.4
+    },
+    "mlp.up_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 885715.4375,
+     "sec": 10.2
+    }
+   }
+  },
+  "14": {
+   "rel_out_err": 0.020365102216601372,
+   "sec": 119.9,
+   "linears": {
+    "linear_attn.in_proj_qkv": {
+     "bits": 3,
+     "shape": [
+      10240,
+      5120
+     ],
+     "gptq_loss": 2141458.0,
+     "sec": 8.3
+    },
+    "linear_attn.in_proj_z": {
+     "bits": 3,
+     "shape": [
+      6144,
+      5120
+     ],
+     "gptq_loss": 1288526.0,
+     "sec": 4.1
+    },
+    "linear_attn.in_proj_b": {
+     "bits": 8,
+     "shape": [
+      48,
+      5120
+     ],
+     "gptq_loss": 13.686038970947266,
+     "sec": 0.6
+    },
+    "linear_attn.in_proj_a": {
+     "bits": 8,
+     "shape": [
+      48,
+      5120
+     ],
+     "gptq_loss": 16.04024887084961,
+     "sec": 0.4
+    },
+    "linear_attn.out_proj": {
+     "bits": 3,
+     "shape": [
+      5120,
+      6144
+     ],
+     "gptq_loss": 23165.12109375,
+     "sec": 4.2
+    },
+    "mlp.gate_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 965161.0625,
+     "sec": 11.1
+    },
+    "mlp.down_proj": {
+     "bits": 3,
+     "shape": [
+      5120,
+      17408
+     ],
+     "gptq_loss": 23373.8515625,
+     "sec": 30.6
+    },
+    "mlp.up_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 924151.75,
+     "sec": 10.8
+    }
+   }
+  },
+  "15": {
+   "rel_out_err": 0.016125166788697243,
+   "sec": 108.9,
+   "linears": {
+    "self_attn.q_proj": {
+     "bits": 4,
+     "shape": [
+      12288,
+      5120
+     ],
+     "gptq_loss": 830860.5,
+     "sec": 7.2
+    },
+    "self_attn.k_proj": {
+     "bits": 4,
+     "shape": [
+      1024,
+      5120
+     ],
+     "gptq_loss": 72813.0078125,
+     "sec": 1.1
+    },
+    "self_attn.v_proj": {
+     "bits": 4,
+     "shape": [
+      1024,
+      5120
+     ],
+     "gptq_loss": 74776.0,
+     "sec": 0.9
+    },
+    "self_attn.o_proj": {
+     "bits": 4,
+     "shape": [
+      5120,
+      6144
+     ],
+     "gptq_loss": 2795.85693359375,
+     "sec": 4.5
+    },
+    "mlp.gate_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 1072081.0,
+     "sec": 10.2
+    },
+    "mlp.down_proj": {
+     "bits": 3,
+     "shape": [
+      5120,
+      17408
+     ],
+     "gptq_loss": 26425.638671875,
+     "sec": 26.7
+    },
+    "mlp.up_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 1034803.125,
+     "sec": 10.3
+    }
+   }
+  },
+  "16": {
+   "rel_out_err": 0.02121134102344513,
+   "sec": 118.1,
+   "linears": {
+    "linear_attn.in_proj_qkv": {
+     "bits": 3,
+     "shape": [
+      10240,
+      5120
+     ],
+     "gptq_loss": 2215644.25,
+     "sec": 7.8
+    },
+    "linear_attn.in_proj_z": {
+     "bits": 3,
+     "shape": [
+      6144,
+      5120
+     ],
+     "gptq_loss": 1337734.125,
+     "sec": 3.7
+    },
+    "linear_attn.in_proj_b": {
+     "bits": 8,
+     "shape": [
+      48,
+      5120
+     ],
+     "gptq_loss": 10.555788040161133,
+     "sec": 0.5
+    },
+    "linear_attn.in_proj_a": {
+     "bits": 8,
+     "shape": [
+      48,
+      5120
+     ],
+     "gptq_loss": 17.62310218811035,
+     "sec": 0.4
+    },
+    "linear_attn.out_proj": {
+     "bits": 3,
+     "shape": [
+      5120,
+      6144
+     ],
+     "gptq_loss": 23480.3046875,
+     "sec": 4.3
+    },
+    "mlp.gate_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 1181948.75,
+     "sec": 11.0
+    },
+    "mlp.down_proj": {
+     "bits": 3,
+     "shape": [
+      5120,
+      17408
+     ],
+     "gptq_loss": 32380.3046875,
+     "sec": 32.1
+    },
+    "mlp.up_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 1134417.5,
+     "sec": 10.7
+    }
+   }
+  },
+  "17": {
+   "rel_out_err": 0.024623284116387367,
+   "sec": 122.4,
+   "linears": {
+    "linear_attn.in_proj_qkv": {
+     "bits": 3,
+     "shape": [
+      10240,
+      5120
+     ],
+     "gptq_loss": 2517636.5,
+     "sec": 8.0
+    },
+    "linear_attn.in_proj_z": {
+     "bits": 3,
+     "shape": [
+      6144,
+      5120
+     ],
+     "gptq_loss": 1388579.5,
+     "sec": 3.7
+    },
+    "linear_attn.in_proj_b": {
+     "bits": 8,
+     "shape": [
+      48,
+      5120
+     ],
+     "gptq_loss": 13.699278831481934,
+     "sec": 0.5
+    },
+    "linear_attn.in_proj_a": {
+     "bits": 8,
+     "shape": [
+      48,
+      5120
+     ],
+     "gptq_loss": 18.11463165283203,
+     "sec": 0.4
+    },
+    "linear_attn.out_proj": {
+     "bits": 3,
+     "shape": [
+      5120,
+      6144
+     ],
+     "gptq_loss": 33267.71875,
+     "sec": 4.6
+    },
+    "mlp.gate_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 1350155.75,
+     "sec": 11.9
+    },
+    "mlp.down_proj": {
+     "bits": 3,
+     "shape": [
+      5120,
+      17408
+     ],
+     "gptq_loss": 43091.16796875,
+     "sec": 30.9
+    },
+    "mlp.up_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 1294329.875,
+     "sec": 11.2
+    }
+   }
+  },
+  "18": {
+   "rel_out_err": 0.030270174145698547,
+   "sec": 126.3,
+   "linears": {
+    "linear_attn.in_proj_qkv": {
+     "bits": 3,
+     "shape": [
+      10240,
+      5120
+     ],
+     "gptq_loss": 2690754.0,
+     "sec": 8.4
+    },
+    "linear_attn.in_proj_z": {
+     "bits": 3,
+     "shape": [
+      6144,
+      5120
+     ],
+     "gptq_loss": 1559771.375,
+     "sec": 4.3
+    },
+    "linear_attn.in_proj_b": {
+     "bits": 8,
+     "shape": [
+      48,
+      5120
+     ],
+     "gptq_loss": 12.169260025024414,
+     "sec": 0.7
+    },
+    "linear_attn.in_proj_a": {
+     "bits": 8,
+     "shape": [
+      48,
+      5120
+     ],
+     "gptq_loss": 18.691768646240234,
+     "sec": 0.4
+    },
+    "linear_attn.out_proj": {
+     "bits": 3,
+     "shape": [
+      5120,
+      6144
+     ],
+     "gptq_loss": 39959.703125,
+     "sec": 4.3
+    },
+    "mlp.gate_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 1653967.625,
+     "sec": 11.5
+    },
+    "mlp.down_proj": {
+     "bits": 3,
+     "shape": [
+      5120,
+      17408
+     ],
+     "gptq_loss": 71238.9375,
+     "sec": 33.9
+    },
+    "mlp.up_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 1549928.75,
+     "sec": 11.9
+    }
+   }
+  },
+  "19": {
+   "rel_out_err": 0.03091876022517681,
+   "sec": 114.8,
+   "linears": {
+    "self_attn.q_proj": {
+     "bits": 4,
+     "shape": [
+      12288,
+      5120
+     ],
+     "gptq_loss": 1045846.3125,
+     "sec": 7.3
+    },
+    "self_attn.k_proj": {
+     "bits": 4,
+     "shape": [
+      1024,
+      5120
+     ],
+     "gptq_loss": 91291.40625,
+     "sec": 1.1
+    },
+    "self_attn.v_proj": {
+     "bits": 4,
+     "shape": [
+      1024,
+      5120
+     ],
+     "gptq_loss": 103984.25,
+     "sec": 0.9
+    },
+    "self_attn.o_proj": {
+     "bits": 4,
+     "shape": [
+      5120,
+      6144
+     ],
+     "gptq_loss": 11915.4560546875,
+     "sec": 3.9
+    },
+    "mlp.gate_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 2095845.375,
+     "sec": 10.9
+    },
+    "mlp.down_proj": {
+     "bits": 3,
+     "shape": [
+      5120,
+      17408
+     ],
+     "gptq_loss": 96681.734375,
+     "sec": 30.9
+    },
+    "mlp.up_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 1975557.625,
+     "sec": 10.6
+    }
+   }
+  },
+  "20": {
+   "rel_out_err": 0.04109595715999603,
+   "sec": 116.5,
+   "linears": {
+    "linear_attn.in_proj_qkv": {
+     "bits": 3,
+     "shape": [
+      10240,
+      5120
+     ],
+     "gptq_loss": 4931350.5,
+     "sec": 8.0
+    },
+    "linear_attn.in_proj_z": {
+     "bits": 3,
+     "shape": [
+      6144,
+      5120
+     ],
+     "gptq_loss": 2828579.5,
+     "sec": 4.0
+    },
+    "linear_attn.in_proj_b": {
+     "bits": 8,
+     "shape": [
+      48,
+      5120
+     ],
+     "gptq_loss": 21.208309173583984,
+     "sec": 0.5
+    },
+    "linear_attn.in_proj_a": {
+     "bits": 8,
+     "shape": [
+      48,
+      5120
+     ],
+     "gptq_loss": 32.32530975341797,
+     "sec": 0.5
+    },
+    "linear_attn.out_proj": {
+     "bits": 3,
+     "shape": [
+      5120,
+      6144
+     ],
+     "gptq_loss": 69196.46875,
+     "sec": 4.4
+    },
+    "mlp.gate_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 2574732.0,
+     "sec": 11.8
+    },
+    "mlp.down_proj": {
+     "bits": 3,
+     "shape": [
+      5120,
+      17408
+     ],
+     "gptq_loss": 115444.6015625,
+     "sec": 29.3
+    },
+    "mlp.up_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 2389514.0,
+     "sec": 11.2
+    }
+   }
+  },
+  "21": {
+   "rel_out_err": 0.04176950454711914,
+   "sec": 121.1,
+   "linears": {
+    "linear_attn.in_proj_qkv": {
+     "bits": 3,
+     "shape": [
+      10240,
+      5120
+     ],
+     "gptq_loss": 6073267.0,
+     "sec": 7.7
+    },
+    "linear_attn.in_proj_z": {
+     "bits": 3,
+     "shape": [
+      6144,
+      5120
+     ],
+     "gptq_loss": 3926112.0,
+     "sec": 3.7
+    },
+    "linear_attn.in_proj_b": {
+     "bits": 8,
+     "shape": [
+      48,
+      5120
+     ],
+     "gptq_loss": 26.04323959350586,
+     "sec": 0.5
+    },
+    "linear_attn.in_proj_a": {
+     "bits": 8,
+     "shape": [
+      48,
+      5120
+     ],
+     "gptq_loss": 37.77594757080078,
+     "sec": 0.4
+    },
+    "linear_attn.out_proj": {
+     "bits": 3,
+     "shape": [
+      5120,
+      6144
+     ],
+     "gptq_loss": 85763.9140625,
+     "sec": 4.3
+    },
+    "mlp.gate_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 2821570.0,
+     "sec": 11.6
+    },
+    "mlp.down_proj": {
+     "bits": 3,
+     "shape": [
+      5120,
+      17408
+     ],
+     "gptq_loss": 124612.9296875,
+     "sec": 32.6
+    },
+    "mlp.up_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 2636102.0,
+     "sec": 11.2
+    }
+   }
+  },
+  "22": {
+   "rel_out_err": 0.04054999724030495,
+   "sec": 117.1,
+   "linears": {
+    "linear_attn.in_proj_qkv": {
+     "bits": 3,
+     "shape": [
+      10240,
+      5120
+     ],
+     "gptq_loss": 5364938.5,
+     "sec": 7.7
+    },
+    "linear_attn.in_proj_z": {
+     "bits": 3,
+     "shape": [
+      6144,
+      5120
+     ],
+     "gptq_loss": 3305613.0,
+     "sec": 3.6
+    },
+    "linear_attn.in_proj_b": {
+     "bits": 8,
+     "shape": [
+      48,
+      5120
+     ],
+     "gptq_loss": 23.061058044433594,
+     "sec": 0.5
+    },
+    "linear_attn.in_proj_a": {
+     "bits": 8,
+     "shape": [
+      48,
+      5120
+     ],
+     "gptq_loss": 33.051170349121094,
+     "sec": 0.4
+    },
+    "linear_attn.out_proj": {
+     "bits": 3,
+     "shape": [
+      5120,
+      6144
+     ],
+     "gptq_loss": 82145.46875,
+     "sec": 4.6
+    },
+    "mlp.gate_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 3372139.5,
+     "sec": 11.4
+    },
+    "mlp.down_proj": {
+     "bits": 3,
+     "shape": [
+      5120,
+      17408
+     ],
+     "gptq_loss": 139604.765625,
+     "sec": 32.9
+    },
+    "mlp.up_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 2946095.0,
+     "sec": 9.8
+    }
+   }
+  },
+  "23": {
+   "rel_out_err": 0.036717891693115234,
+   "sec": 112.4,
+   "linears": {
+    "self_attn.q_proj": {
+     "bits": 4,
+     "shape": [
+      12288,
+      5120
+     ],
+     "gptq_loss": 1406258.25,
+     "sec": 6.4
+    },
+    "self_attn.k_proj": {
+     "bits": 4,
+     "shape": [
+      1024,
+      5120
+     ],
+     "gptq_loss": 135100.53125,
+     "sec": 0.9
+    },
+    "self_attn.v_proj": {
+     "bits": 4,
+     "shape": [
+      1024,
+      5120
+     ],
+     "gptq_loss": 152296.90625,
+     "sec": 0.9
+    },
+    "self_attn.o_proj": {
+     "bits": 4,
+     "shape": [
+      5120,
+      6144
+     ],
+     "gptq_loss": 15075.388671875,
+     "sec": 3.7
+    },
+    "mlp.gate_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 3389931.0,
+     "sec": 11.3
+    },
+    "mlp.down_proj": {
+     "bits": 3,
+     "shape": [
+      5120,
+      17408
+     ],
+     "gptq_loss": 143837.21875,
+     "sec": 30.7
+    },
+    "mlp.up_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 3137588.5,
+     "sec": 10.5
+    }
+   }
+  },
+  "24": {
+   "rel_out_err": 0.04411894083023071,
+   "sec": 125.6,
+   "linears": {
+    "linear_attn.in_proj_qkv": {
+     "bits": 3,
+     "shape": [
+      10240,
+      5120
+     ],
+     "gptq_loss": 5205445.0,
+     "sec": 7.6
+    },
+    "linear_attn.in_proj_z": {
+     "bits": 3,
+     "shape": [
+      6144,
+      5120
+     ],
+     "gptq_loss": 2953394.0,
+     "sec": 3.9
+    },
+    "linear_attn.in_proj_b": {
+     "bits": 8,
+     "shape": [
+      48,
+      5120
+     ],
+     "gptq_loss": 20.394609451293945,
+     "sec": 0.5
+    },
+    "linear_attn.in_proj_a": {
+     "bits": 8,
+     "shape": [
+      48,
+      5120
+     ],
+     "gptq_loss": 24.9736328125,
+     "sec": 0.4
+    },
+    "linear_attn.out_proj": {
+     "bits": 3,
+     "shape": [
+      5120,
+      6144
+     ],
+     "gptq_loss": 97922.8203125,
+     "sec": 4.3
+    },
+    "mlp.gate_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 3671300.25,
+     "sec": 11.2
+    },
+    "mlp.down_proj": {
+     "bits": 3,
+     "shape": [
+      5120,
+      17408
+     ],
+     "gptq_loss": 164654.71875,
+     "sec": 33.9
+    },
+    "mlp.up_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 3398233.5,
+     "sec": 11.3
+    }
+   }
+  },
+  "25": {
+   "rel_out_err": 0.04205486178398132,
+   "sec": 113.8,
+   "linears": {
+    "linear_attn.in_proj_qkv": {
+     "bits": 3,
+     "shape": [
+      10240,
+      5120
+     ],
+     "gptq_loss": 5312208.0,
+     "sec": 8.3
+    },
+    "linear_attn.in_proj_z": {
+     "bits": 3,
+     "shape": [
+      6144,
+      5120
+     ],
+     "gptq_loss": 2860898.5,
+     "sec": 3.7
+    },
+    "linear_attn.in_proj_b": {
+     "bits": 8,
+     "shape": [
+      48,
+      5120
+     ],
+     "gptq_loss": 19.491474151611328,
+     "sec": 0.5
+    },
+    "linear_attn.in_proj_a": {
+     "bits": 8,
+     "shape": [
+      48,
+      5120
+     ],
+     "gptq_loss": 25.67420196533203,
+     "sec": 0.4
+    },
+    "linear_attn.out_proj": {
+     "bits": 3,
+     "shape": [
+      5120,
+      6144
+     ],
+     "gptq_loss": 97620.0390625,
+     "sec": 4.2
+    },
+    "mlp.gate_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 3478280.0,
+     "sec": 10.9
+    },
+    "mlp.down_proj": {
+     "bits": 3,
+     "shape": [
+      5120,
+      17408
+     ],
+     "gptq_loss": 161798.34375,
+     "sec": 28.1
+    },
+    "mlp.up_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 3381939.0,
+     "sec": 9.8
+    }
+   }
+  },
+  "26": {
+   "rel_out_err": 0.04116876423358917,
+   "sec": 114.7,
+   "linears": {
+    "linear_attn.in_proj_qkv": {
+     "bits": 3,
+     "shape": [
+      10240,
+      5120
+     ],
+     "gptq_loss": 4750747.5,
+     "sec": 8.0
+    },
+    "linear_attn.in_proj_z": {
+     "bits": 3,
+     "shape": [
+      6144,
+      5120
+     ],
+     "gptq_loss": 2477588.5,
+     "sec": 3.7
+    },
+    "linear_attn.in_proj_b": {
+     "bits": 8,
+     "shape": [
+      48,
+      5120
+     ],
+     "gptq_loss": 17.348403930664062,
+     "sec": 0.5
+    },
+    "linear_attn.in_proj_a": {
+     "bits": 8,
+     "shape": [
+      48,
+      5120
+     ],
+     "gptq_loss": 23.577354431152344,
+     "sec": 0.4
+    },
+    "linear_attn.out_proj": {
+     "bits": 3,
+     "shape": [
+      5120,
+      6144
+     ],
+     "gptq_loss": 111798.390625,
+     "sec": 4.1
+    },
+    "mlp.gate_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 3207579.5,
+     "sec": 11.0
+    },
+    "mlp.down_proj": {
+     "bits": 3,
+     "shape": [
+      5120,
+      17408
+     ],
+     "gptq_loss": 169440.75,
+     "sec": 29.0
+    },
+    "mlp.up_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 3278334.0,
+     "sec": 10.7
+    }
+   }
+  },
+  "27": {
+   "rel_out_err": 0.03708275407552719,
+   "sec": 113.3,
+   "linears": {
+    "self_attn.q_proj": {
+     "bits": 4,
+     "shape": [
+      12288,
+      5120
+     ],
+     "gptq_loss": 1275008.625,
+     "sec": 8.0
+    },
+    "self_attn.k_proj": {
+     "bits": 4,
+     "shape": [
+      1024,
+      5120
+     ],
+     "gptq_loss": 124164.8125,
+     "sec": 1.1
+    },
+    "self_attn.v_proj": {
+     "bits": 4,
+     "shape": [
+      1024,
+      5120
+     ],
+     "gptq_loss": 120955.796875,
+     "sec": 0.9
+    },
+    "self_attn.o_proj": {
+     "bits": 4,
+     "shape": [
+      5120,
+      6144
+     ],
+     "gptq_loss": 31333.279296875,
+     "sec": 3.8
+    },
+    "mlp.gate_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 3358892.5,
+     "sec": 10.9
+    },
+    "mlp.down_proj": {
+     "bits": 3,
+     "shape": [
+      5120,
+      17408
+     ],
+     "gptq_loss": 180715.28125,
+     "sec": 29.5
+    },
+    "mlp.up_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 3541155.75,
+     "sec": 9.9
+    }
+   }
+  },
+  "28": {
+   "rel_out_err": 0.04359421506524086,
+   "sec": 115.4,
+   "linears": {
+    "linear_attn.in_proj_qkv": {
+     "bits": 3,
+     "shape": [
+      10240,
+      5120
+     ],
+     "gptq_loss": 4711336.0,
+     "sec": 8.0
+    },
+    "linear_attn.in_proj_z": {
+     "bits": 3,
+     "shape": [
+      6144,
+      5120
+     ],
+     "gptq_loss": 2345221.0,
+     "sec": 3.9
+    },
+    "linear_attn.in_proj_b": {
+     "bits": 8,
+     "shape": [
+      48,
+      5120
+     ],
+     "gptq_loss": 17.46906280517578,
+     "sec": 0.5
+    },
+    "linear_attn.in_proj_a": {
+     "bits": 8,
+     "shape": [
+      48,
+      5120
+     ],
+     "gptq_loss": 25.614933013916016,
+     "sec": 0.4
+    },
+    "linear_attn.out_proj": {
+     "bits": 3,
+     "shape": [
+      5120,
+      6144
+     ],
+     "gptq_loss": 134756.21875,
+     "sec": 4.3
+    },
+    "mlp.gate_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 3231244.75,
+     "sec": 11.0
+    },
+    "mlp.down_proj": {
+     "bits": 3,
+     "shape": [
+      5120,
+      17408
+     ],
+     "gptq_loss": 183966.796875,
+     "sec": 31.3
+    },
+    "mlp.up_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 3472854.5,
+     "sec": 10.0
+    }
+   }
+  },
+  "29": {
+   "rel_out_err": 0.04143933206796646,
+   "sec": 120.1,
+   "linears": {
+    "linear_attn.in_proj_qkv": {
+     "bits": 3,
+     "shape": [
+      10240,
+      5120
+     ],
+     "gptq_loss": 5134378.0,
+     "sec": 12.4
+    },
+    "linear_attn.in_proj_z": {
+     "bits": 3,
+     "shape": [
+      6144,
+      5120
+     ],
+     "gptq_loss": 2588050.5,
+     "sec": 4.1
+    },
+    "linear_attn.in_proj_b": {
+     "bits": 8,
+     "shape": [
+      48,
+      5120
+     ],
+     "gptq_loss": 20.85898780822754,
+     "sec": 0.6
+    },
+    "linear_attn.in_proj_a": {
+     "bits": 8,
+     "shape": [
+      48,
+      5120
+     ],
+     "gptq_loss": 23.690715789794922,
+     "sec": 0.4
+    },
+    "linear_attn.out_proj": {
+     "bits": 3,
+     "shape": [
+      5120,
+      6144
+     ],
+     "gptq_loss": 121293.34375,
+     "sec": 4.9
+    },
+    "mlp.gate_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 3245059.0,
+     "sec": 12.0
+    },
+    "mlp.down_proj": {
+     "bits": 3,
+     "shape": [
+      5120,
+      17408
+     ],
+     "gptq_loss": 185603.828125,
+     "sec": 29.2
+    },
+    "mlp.up_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 3508818.0,
+     "sec": 10.6
+    }
+   }
+  },
+  "30": {
+   "rel_out_err": 0.0429072231054306,
+   "sec": 112.3,
+   "linears": {
+    "linear_attn.in_proj_qkv": {
+     "bits": 3,
+     "shape": [
+      10240,
+      5120
+     ],
+     "gptq_loss": 5133025.0,
+     "sec": 7.5
+    },
+    "linear_attn.in_proj_z": {
+     "bits": 3,
+     "shape": [
+      6144,
+      5120
+     ],
+     "gptq_loss": 2567831.25,
+     "sec": 4.0
+    },
+    "linear_attn.in_proj_b": {
+     "bits": 8,
+     "shape": [
+      48,
+      5120
+     ],
+     "gptq_loss": 22.81856918334961,
+     "sec": 0.5
+    },
+    "linear_attn.in_proj_a": {
+     "bits": 8,
+     "shape": [
+      48,
+      5120
+     ],
+     "gptq_loss": 25.224945068359375,
+     "sec": 0.4
+    },
+    "linear_attn.out_proj": {
+     "bits": 3,
+     "shape": [
+      5120,
+      6144
+     ],
+     "gptq_loss": 153760.6875,
+     "sec": 4.3
+    },
+    "mlp.gate_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 3168781.0,
+     "sec": 11.0
+    },
+    "mlp.down_proj": {
+     "bits": 3,
+     "shape": [
+      5120,
+      17408
+     ],
+     "gptq_loss": 190419.6875,
+     "sec": 29.0
+    },
+    "mlp.up_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 3514560.25,
+     "sec": 10.2
+    }
+   }
+  },
+  "31": {
+   "rel_out_err": 0.03809804469347,
+   "sec": 111.5,
+   "linears": {
+    "self_attn.q_proj": {
+     "bits": 4,
+     "shape": [
+      12288,
+      5120
+     ],
+     "gptq_loss": 1290905.375,
+     "sec": 6.8
+    },
+    "self_attn.k_proj": {
+     "bits": 4,
+     "shape": [
+      1024,
+      5120
+     ],
+     "gptq_loss": 132536.28125,
+     "sec": 0.9
+    },
+    "self_attn.v_proj": {
+     "bits": 4,
+     "shape": [
+      1024,
+      5120
+     ],
+     "gptq_loss": 160292.40625,
+     "sec": 0.9
+    },
+    "self_attn.o_proj": {
+     "bits": 4,
+     "shape": [
+      5120,
+      6144
+     ],
+     "gptq_loss": 40341.6015625,
+     "sec": 4.2
+    },
+    "mlp.gate_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 3411925.0,
+     "sec": 11.4
+    },
+    "mlp.down_proj": {
+     "bits": 3,
+     "shape": [
+      5120,
+      17408
+     ],
+     "gptq_loss": 210135.21875,
+     "sec": 30.0
+    },
+    "mlp.up_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 3871338.5,
+     "sec": 10.2
+    }
+   }
+  },
+  "32": {
+   "rel_out_err": 0.04644765332341194,
+   "sec": 109.8,
+   "linears": {
+    "linear_attn.in_proj_qkv": {
+     "bits": 3,
+     "shape": [
+      10240,
+      5120
+     ],
+     "gptq_loss": 5449171.0,
+     "sec": 7.8
+    },
+    "linear_attn.in_proj_z": {
+     "bits": 3,
+     "shape": [
+      6144,
+      5120
+     ],
+     "gptq_loss": 2559519.0,
+     "sec": 3.9
+    },
+    "linear_attn.in_proj_b": {
+     "bits": 8,
+     "shape": [
+      48,
+      5120
+     ],
+     "gptq_loss": 17.174219131469727,
+     "sec": 0.5
+    },
+    "linear_attn.in_proj_a": {
+     "bits": 8,
+     "shape": [
+      48,
+      5120
+     ],
+     "gptq_loss": 29.919822692871094,
+     "sec": 0.4
+    },
+    "linear_attn.out_proj": {
+     "bits": 3,
+     "shape": [
+      5120,
+      6144
+     ],
+     "gptq_loss": 154617.640625,
+     "sec": 4.4
+    },
+    "mlp.gate_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 3589717.75,
+     "sec": 11.0
+    },
+    "mlp.down_proj": {
+     "bits": 3,
+     "shape": [
+      5120,
+      17408
+     ],
+     "gptq_loss": 222556.375,
+     "sec": 28.9
+    },
+    "mlp.up_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 4109492.75,
+     "sec": 11.1
+    }
+   }
+  },
+  "33": {
+   "rel_out_err": 0.04911702498793602,
+   "sec": 526.9,
+   "linears": {
+    "linear_attn.in_proj_qkv": {
+     "bits": 3,
+     "shape": [
+      10240,
+      5120
+     ],
+     "gptq_loss": 6441746.5,
+     "sec": 8.1
+    },
+    "linear_attn.in_proj_z": {
+     "bits": 3,
+     "shape": [
+      6144,
+      5120
+     ],
+     "gptq_loss": 2951964.5,
+     "sec": 4.2
+    },
+    "linear_attn.in_proj_b": {
+     "bits": 8,
+     "shape": [
+      48,
+      5120
+     ],
+     "gptq_loss": 18.634199142456055,
+     "sec": 0.5
+    },
+    "linear_attn.in_proj_a": {
+     "bits": 8,
+     "shape": [
+      48,
+      5120
+     ],
+     "gptq_loss": 29.761329650878906,
+     "sec": 0.4
+    },
+    "linear_attn.out_proj": {
+     "bits": 3,
+     "shape": [
+      5120,
+      6144
+     ],
+     "gptq_loss": 181094.703125,
+     "sec": 4.1
+    },
+    "mlp.gate_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 3723737.25,
+     "sec": 11.0
+    },
+    "mlp.down_proj": {
+     "bits": 3,
+     "shape": [
+      5120,
+      17408
+     ],
+     "gptq_loss": 230518.96875,
+     "sec": 408.1
+    },
+    "mlp.up_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 4306553.0,
+     "sec": 18.8
+    }
+   }
+  },
+  "34": {
+   "rel_out_err": 0.0537521056830883,
+   "sec": 329.8,
+   "linears": {
+    "linear_attn.in_proj_qkv": {
+     "bits": 3,
+     "shape": [
+      10240,
+      5120
+     ],
+     "gptq_loss": 6281445.0,
+     "sec": 58.1
+    },
+    "linear_attn.in_proj_z": {
+     "bits": 3,
+     "shape": [
+      6144,
+      5120
+     ],
+     "gptq_loss": 2946585.75,
+     "sec": 3.7
+    },
+    "linear_attn.in_proj_b": {
+     "bits": 8,
+     "shape": [
+      48,
+      5120
+     ],
+     "gptq_loss": 18.369136810302734,
+     "sec": 0.5
+    },
+    "linear_attn.in_proj_a": {
+     "bits": 8,
+     "shape": [
+      48,
+      5120
+     ],
+     "gptq_loss": 33.461341857910156,
+     "sec": 0.5
+    },
+    "linear_attn.out_proj": {
+     "bits": 3,
+     "shape": [
+      5120,
+      6144
+     ],
+     "gptq_loss": 184258.78125,
+     "sec": 5.6
+    },
+    "mlp.gate_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 4050456.75,
+     "sec": 17.5
+    },
+    "mlp.down_proj": {
+     "bits": 3,
+     "shape": [
+      5120,
+      17408
+     ],
+     "gptq_loss": 307146.78125,
+     "sec": 57.5
+    },
+    "mlp.up_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 4652737.5,
+     "sec": 17.6
+    }
+   }
+  },
+  "35": {
+   "rel_out_err": 0.04788085073232651,
+   "sec": 358.8,
+   "linears": {
+    "self_attn.q_proj": {
+     "bits": 4,
+     "shape": [
+      12288,
+      5120
+     ],
+     "gptq_loss": 1651376.75,
+     "sec": 9.2
+    },
+    "self_attn.k_proj": {
+     "bits": 4,
+     "shape": [
+      1024,
+      5120
+     ],
+     "gptq_loss": 169788.171875,
+     "sec": 1.7
+    },
+    "self_attn.v_proj": {
+     "bits": 4,
+     "shape": [
+      1024,
+      5120
+     ],
+     "gptq_loss": 245742.46875,
+     "sec": 1.4
+    },
+    "self_attn.o_proj": {
+     "bits": 4,
+     "shape": [
+      5120,
+      6144
+     ],
+     "gptq_loss": 70023.8125,
+     "sec": 5.5
+    },
+    "mlp.gate_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 4326618.5,
+     "sec": 48.2
+    },
+    "mlp.down_proj": {
+     "bits": 3,
+     "shape": [
+      5120,
+      17408
+     ],
+     "gptq_loss": 335099.1875,
+     "sec": 59.0
+    },
+    "mlp.up_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 4852248.0,
+     "sec": 46.9
+    }
+   }
+  },
+  "36": {
+   "rel_out_err": 0.0504394993185997,
+   "sec": 377.4,
+   "linears": {
+    "linear_attn.in_proj_qkv": {
+     "bits": 3,
+     "shape": [
+      10240,
+      5120
+     ],
+     "gptq_loss": 9042152.0,
+     "sec": 58.7
+    },
+    "linear_attn.in_proj_z": {
+     "bits": 3,
+     "shape": [
+      6144,
+      5120
+     ],
+     "gptq_loss": 4569014.0,
+     "sec": 3.8
+    },
+    "linear_attn.in_proj_b": {
+     "bits": 8,
+     "shape": [
+      48,
+      5120
+     ],
+     "gptq_loss": 26.897634506225586,
+     "sec": 0.5
+    },
+    "linear_attn.in_proj_a": {
+     "bits": 8,
+     "shape": [
+      48,
+      5120
+     ],
+     "gptq_loss": 51.27109146118164,
+     "sec": 0.5
+    },
+    "linear_attn.out_proj": {
+     "bits": 3,
+     "shape": [
+      5120,
+      6144
+     ],
+     "gptq_loss": 184492.40625,
+     "sec": 5.3
+    },
+    "mlp.gate_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 4755977.0,
+     "sec": 20.6
+    },
+    "mlp.down_proj": {
+     "bits": 3,
+     "shape": [
+      5120,
+      17408
+     ],
+     "gptq_loss": 299510.9375,
+     "sec": 61.9
+    },
+    "mlp.up_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 4731242.0,
+     "sec": 27.9
+    }
+   }
+  },
+  "37": {
+   "rel_out_err": 0.048432715237140656,
+   "sec": 283.8,
+   "linears": {
+    "linear_attn.in_proj_qkv": {
+     "bits": 3,
+     "shape": [
+      10240,
+      5120
+     ],
+     "gptq_loss": 9501330.0,
+     "sec": 22.8
+    },
+    "linear_attn.in_proj_z": {
+     "bits": 3,
+     "shape": [
+      6144,
+      5120
+     ],
+     "gptq_loss": 5508716.5,
+     "sec": 4.6
+    },
+    "linear_attn.in_proj_b": {
+     "bits": 8,
+     "shape": [
+      48,
+      5120
+     ],
+     "gptq_loss": 29.06414794921875,
+     "sec": 0.7
+    },
+    "linear_attn.in_proj_a": {
+     "bits": 8,
+     "shape": [
+      48,
+      5120
+     ],
+     "gptq_loss": 57.20826721191406,
+     "sec": 0.7
+    },
+    "linear_attn.out_proj": {
+     "bits": 3,
+     "shape": [
+      5120,
+      6144
+     ],
+     "gptq_loss": 186287.90625,
+     "sec": 6.7
+    },
+    "mlp.gate_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 4806172.0,
+     "sec": 17.8
+    },
+    "mlp.down_proj": {
+     "bits": 3,
+     "shape": [
+      5120,
+      17408
+     ],
+     "gptq_loss": 277145.5625,
+     "sec": 55.4
+    },
+    "mlp.up_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 4681917.0,
+     "sec": 14.7
+    }
+   }
+  },
+  "38": {
+   "rel_out_err": 0.04525331035256386,
+   "sec": 324.9,
+   "linears": {
+    "linear_attn.in_proj_qkv": {
+     "bits": 3,
+     "shape": [
+      10240,
+      5120
+     ],
+     "gptq_loss": 8500483.0,
+     "sec": 8.7
+    },
+    "linear_attn.in_proj_z": {
+     "bits": 3,
+     "shape": [
+      6144,
+      5120
+     ],
+     "gptq_loss": 5039406.0,
+     "sec": 5.5
+    },
+    "linear_attn.in_proj_b": {
+     "bits": 8,
+     "shape": [
+      48,
+      5120
+     ],
+     "gptq_loss": 23.78997802734375,
+     "sec": 0.8
+    },
+    "linear_attn.in_proj_a": {
+     "bits": 8,
+     "shape": [
+      48,
+      5120
+     ],
+     "gptq_loss": 52.34160232543945,
+     "sec": 0.7
+    },
+    "linear_attn.out_proj": {
+     "bits": 3,
+     "shape": [
+      5120,
+      6144
+     ],
+     "gptq_loss": 140139.1875,
+     "sec": 10.3
+    },
+    "mlp.gate_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 6313247.0,
+     "sec": 31.2
+    },
+    "mlp.down_proj": {
+     "bits": 3,
+     "shape": [
+      5120,
+      17408
+     ],
+     "gptq_loss": 278542.25,
+     "sec": 60.7
+    },
+    "mlp.up_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 5267527.0,
+     "sec": 15.5
+    }
+   }
+  },
+  "39": {
+   "rel_out_err": 0.040765974670648575,
+   "sec": 274.2,
+   "linears": {
+    "self_attn.q_proj": {
+     "bits": 4,
+     "shape": [
+      12288,
+      5120
+     ],
+     "gptq_loss": 1857399.875,
+     "sec": 22.1
+    },
+    "self_attn.k_proj": {
+     "bits": 4,
+     "shape": [
+      1024,
+      5120
+     ],
+     "gptq_loss": 189453.3125,
+     "sec": 1.2
+    },
+    "self_attn.v_proj": {
+     "bits": 4,
+     "shape": [
+      1024,
+      5120
+     ],
+     "gptq_loss": 247160.953125,
+     "sec": 1.1
+    },
+    "self_attn.o_proj": {
+     "bits": 4,
+     "shape": [
+      5120,
+      6144
+     ],
+     "gptq_loss": 40704.765625,
+     "sec": 5.6
+    },
+    "mlp.gate_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 5660478.5,
+     "sec": 17.8
+    },
+    "mlp.down_proj": {
+     "bits": 3,
+     "shape": [
+      5120,
+      17408
+     ],
+     "gptq_loss": 254350.515625,
+     "sec": 55.8
+    },
+    "mlp.up_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 5074931.5,
+     "sec": 31.1
+    }
+   }
+  },
+  "40": {
+   "rel_out_err": 0.047197967767715454,
+   "sec": 271.0,
+   "linears": {
+    "linear_attn.in_proj_qkv": {
+     "bits": 3,
+     "shape": [
+      10240,
+      5120
+     ],
+     "gptq_loss": 8099637.0,
+     "sec": 13.3
+    },
+    "linear_attn.in_proj_z": {
+     "bits": 3,
+     "shape": [
+      6144,
+      5120
+     ],
+     "gptq_loss": 4518026.0,
+     "sec": 6.7
+    },
+    "linear_attn.in_proj_b": {
+     "bits": 8,
+     "shape": [
+      48,
+      5120
+     ],
+     "gptq_loss": 25.740497589111328,
+     "sec": 0.8
+    },
+    "linear_attn.in_proj_a": {
+     "bits": 8,
+     "shape": [
+      48,
+      5120
+     ],
+     "gptq_loss": 37.33831024169922,
+     "sec": 0.8
+    },
+    "linear_attn.out_proj": {
+     "bits": 3,
+     "shape": [
+      5120,
+      6144
+     ],
+     "gptq_loss": 161968.5,
+     "sec": 7.2
+    },
+    "mlp.gate_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 6096493.0,
+     "sec": 25.8
+    },
+    "mlp.down_proj": {
+     "bits": 3,
+     "shape": [
+      5120,
+      17408
+     ],
+     "gptq_loss": 269179.34375,
+     "sec": 64.6
+    },
+    "mlp.up_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 5369676.5,
+     "sec": 17.3
+    }
+   }
+  },
+  "41": {
+   "rel_out_err": 0.045084089040756226,
+   "sec": 256.9,
+   "linears": {
+    "linear_attn.in_proj_qkv": {
+     "bits": 3,
+     "shape": [
+      10240,
+      5120
+     ],
+     "gptq_loss": 7488493.5,
+     "sec": 8.7
+    },
+    "linear_attn.in_proj_z": {
+     "bits": 3,
+     "shape": [
+      6144,
+      5120
+     ],
+     "gptq_loss": 4150023.5,
+     "sec": 5.3
+    },
+    "linear_attn.in_proj_b": {
+     "bits": 8,
+     "shape": [
+      48,
+      5120
+     ],
+     "gptq_loss": 22.978221893310547,
+     "sec": 0.7
+    },
+    "linear_attn.in_proj_a": {
+     "bits": 8,
+     "shape": [
+      48,
+      5120
+     ],
+     "gptq_loss": 36.52462387084961,
+     "sec": 0.7
+    },
+    "linear_attn.out_proj": {
+     "bits": 3,
+     "shape": [
+      5120,
+      6144
+     ],
+     "gptq_loss": 132824.09375,
+     "sec": 6.6
+    },
+    "mlp.gate_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 5189055.0,
+     "sec": 20.0
+    },
+    "mlp.down_proj": {
+     "bits": 3,
+     "shape": [
+      5120,
+      17408
+     ],
+     "gptq_loss": 256592.65625,
+     "sec": 40.4
+    },
+    "mlp.up_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 5089000.0,
+     "sec": 37.7
+    }
+   }
+  },
+  "42": {
+   "rel_out_err": 0.045741092413663864,
+   "sec": 301.9,
+   "linears": {
+    "linear_attn.in_proj_qkv": {
+     "bits": 3,
+     "shape": [
+      10240,
+      5120
+     ],
+     "gptq_loss": 6985406.0,
+     "sec": 55.1
+    },
+    "linear_attn.in_proj_z": {
+     "bits": 3,
+     "shape": [
+      6144,
+      5120
+     ],
+     "gptq_loss": 3751957.0,
+     "sec": 5.2
+    },
+    "linear_attn.in_proj_b": {
+     "bits": 8,
+     "shape": [
+      48,
+      5120
+     ],
+     "gptq_loss": 19.422130584716797,
+     "sec": 0.7
+    },
+    "linear_attn.in_proj_a": {
+     "bits": 8,
+     "shape": [
+      48,
+      5120
+     ],
+     "gptq_loss": 31.335617065429688,
+     "sec": 0.8
+    },
+    "linear_attn.out_proj": {
+     "bits": 3,
+     "shape": [
+      5120,
+      6144
+     ],
+     "gptq_loss": 164293.375,
+     "sec": 7.2
+    },
+    "mlp.gate_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 4699234.0,
+     "sec": 18.9
+    },
+    "mlp.down_proj": {
+     "bits": 3,
+     "shape": [
+      5120,
+      17408
+     ],
+     "gptq_loss": 275074.125,
+     "sec": 51.6
+    },
+    "mlp.up_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 4938147.0,
+     "sec": 27.3
+    }
+   }
+  },
+  "43": {
+   "rel_out_err": 0.0402892529964447,
+   "sec": 375.8,
+   "linears": {
+    "self_attn.q_proj": {
+     "bits": 4,
+     "shape": [
+      12288,
+      5120
+     ],
+     "gptq_loss": 1764738.75,
+     "sec": 10.1
+    },
+    "self_attn.k_proj": {
+     "bits": 4,
+     "shape": [
+      1024,
+      5120
+     ],
+     "gptq_loss": 182809.1875,
+     "sec": 1.6
+    },
+    "self_attn.v_proj": {
+     "bits": 4,
+     "shape": [
+      1024,
+      5120
+     ],
+     "gptq_loss": 240407.75,
+     "sec": 1.4
+    },
+    "self_attn.o_proj": {
+     "bits": 4,
+     "shape": [
+      5120,
+      6144
+     ],
+     "gptq_loss": 59468.3671875,
+     "sec": 6.2
+    },
+    "mlp.gate_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 4668665.0,
+     "sec": 20.4
+    },
+    "mlp.down_proj": {
+     "bits": 3,
+     "shape": [
+      5120,
+      17408
+     ],
+     "gptq_loss": 295107.1875,
+     "sec": 84.0
+    },
+    "mlp.up_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 5102759.0,
+     "sec": 16.8
+    }
+   }
+  },
+  "44": {
+   "rel_out_err": 0.04699598625302315,
+   "sec": 580.5,
+   "linears": {
+    "linear_attn.in_proj_qkv": {
+     "bits": 3,
+     "shape": [
+      10240,
+      5120
+     ],
+     "gptq_loss": 6659645.0,
+     "sec": 6.5
+    },
+    "linear_attn.in_proj_z": {
+     "bits": 3,
+     "shape": [
+      6144,
+      5120
+     ],
+     "gptq_loss": 3306090.5,
+     "sec": 5.6
+    },
+    "linear_attn.in_proj_b": {
+     "bits": 8,
+     "shape": [
+      48,
+      5120
+     ],
+     "gptq_loss": 21.07950210571289,
+     "sec": 0.9
+    },
+    "linear_attn.in_proj_a": {
+     "bits": 8,
+     "shape": [
+      48,
+      5120
+     ],
+     "gptq_loss": 35.81370544433594,
+     "sec": 0.9
+    },
+    "linear_attn.out_proj": {
+     "bits": 3,
+     "shape": [
+      5120,
+      6144
+     ],
+     "gptq_loss": 215248.96875,
+     "sec": 7.3
+    },
+    "mlp.gate_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 4624988.5,
+     "sec": 20.1
+    },
+    "mlp.down_proj": {
+     "bits": 3,
+     "shape": [
+      5120,
+      17408
+     ],
+     "gptq_loss": 325303.5,
+     "sec": 50.8
+    },
+    "mlp.up_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 5111914.0,
+     "sec": 147.1
+    }
+   }
+  },
+  "45": {
+   "rel_out_err": 0.0443318746984005,
+   "sec": 1315.8,
+   "linears": {
+    "linear_attn.in_proj_qkv": {
+     "bits": 3,
+     "shape": [
+      10240,
+      5120
+     ],
+     "gptq_loss": 6711593.0,
+     "sec": 346.7
+    },
+    "linear_attn.in_proj_z": {
+     "bits": 3,
+     "shape": [
+      6144,
+      5120
+     ],
+     "gptq_loss": 3405509.5,
+     "sec": 5.6
+    },
+    "linear_attn.in_proj_b": {
+     "bits": 8,
+     "shape": [
+      48,
+      5120
+     ],
+     "gptq_loss": 20.64360809326172,
+     "sec": 0.9
+    },
+    "linear_attn.in_proj_a": {
+     "bits": 8,
+     "shape": [
+      48,
+      5120
+     ],
+     "gptq_loss": 29.81960678100586,
+     "sec": 0.7
+    },
+    "linear_attn.out_proj": {
+     "bits": 3,
+     "shape": [
+      5120,
+      6144
+     ],
+     "gptq_loss": 172760.25,
+     "sec": 6.2
+    },
+    "mlp.gate_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 4647736.5,
+     "sec": 19.0
+    },
+    "mlp.down_proj": {
+     "bits": 3,
+     "shape": [
+      5120,
+      17408
+     ],
+     "gptq_loss": 328620.21875,
+     "sec": 324.8
+    },
+    "mlp.up_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 5169571.5,
+     "sec": 328.6
+    }
+   }
+  },
+  "46": {
+   "rel_out_err": 0.048460543155670166,
+   "sec": 880.5,
+   "linears": {
+    "linear_attn.in_proj_qkv": {
+     "bits": 3,
+     "shape": [
+      10240,
+      5120
+     ],
+     "gptq_loss": 7050429.0,
+     "sec": 12.9
+    },
+    "linear_attn.in_proj_z": {
+     "bits": 3,
+     "shape": [
+      6144,
+      5120
+     ],
+     "gptq_loss": 3556752.0,
+     "sec": 6.3
+    },
+    "linear_attn.in_proj_b": {
+     "bits": 8,
+     "shape": [
+      48,
+      5120
+     ],
+     "gptq_loss": 20.173717498779297,
+     "sec": 0.8
+    },
+    "linear_attn.in_proj_a": {
+     "bits": 8,
+     "shape": [
+      48,
+      5120
+     ],
+     "gptq_loss": 31.592403411865234,
+     "sec": 0.8
+    },
+    "linear_attn.out_proj": {
+     "bits": 3,
+     "shape": [
+      5120,
+      6144
+     ],
+     "gptq_loss": 262170.0625,
+     "sec": 6.7
+    },
+    "mlp.gate_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 4572893.0,
+     "sec": 18.3
+    },
+    "mlp.down_proj": {
+     "bits": 3,
+     "shape": [
+      5120,
+      17408
+     ],
+     "gptq_loss": 353118.8125,
+     "sec": 45.1
+    },
+    "mlp.up_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 5210571.5,
+     "sec": 13.8
+    }
+   }
+  },
+  "47": {
+   "rel_out_err": 0.042744338512420654,
+   "sec": 1981.7,
+   "linears": {
+    "self_attn.q_proj": {
+     "bits": 4,
+     "shape": [
+      12288,
+      5120
+     ],
+     "gptq_loss": 1912536.5,
+     "sec": 8.2
+    },
+    "self_attn.k_proj": {
+     "bits": 4,
+     "shape": [
+      1024,
+      5120
+     ],
+     "gptq_loss": 196976.484375,
+     "sec": 1.3
+    },
+    "self_attn.v_proj": {
+     "bits": 4,
+     "shape": [
+      1024,
+      5120
+     ],
+     "gptq_loss": 325099.4375,
+     "sec": 1.8
+    },
+    "self_attn.o_proj": {
+     "bits": 4,
+     "shape": [
+      5120,
+      6144
+     ],
+     "gptq_loss": 63859.828125,
+     "sec": 5.8
+    },
+    "mlp.gate_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 5081848.0,
+     "sec": 18.5
+    },
+    "mlp.down_proj": {
+     "bits": 3,
+     "shape": [
+      5120,
+      17408
+     ],
+     "gptq_loss": 434382.875,
+     "sec": 51.1
+    },
+    "mlp.up_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 5766651.5,
+     "sec": 15.5
+    }
+   }
+  },
+  "48": {
+   "rel_out_err": 0.0517122708261013,
+   "sec": 3967.6,
+   "linears": {
+    "linear_attn.in_proj_qkv": {
+     "bits": 3,
+     "shape": [
+      10240,
+      5120
+     ],
+     "gptq_loss": 7679750.5,
+     "sec": 369.3
+    },
+    "linear_attn.in_proj_z": {
+     "bits": 3,
+     "shape": [
+      6144,
+      5120
+     ],
+     "gptq_loss": 3709616.5,
+     "sec": 4.3
+    },
+    "linear_attn.in_proj_b": {
+     "bits": 8,
+     "shape": [
+      48,
+      5120
+     ],
+     "gptq_loss": 16.249263763427734,
+     "sec": 0.6
+    },
+    "linear_attn.in_proj_a": {
+     "bits": 8,
+     "shape": [
+      48,
+      5120
+     ],
+     "gptq_loss": 39.656982421875,
+     "sec": 0.7
+    },
+    "linear_attn.out_proj": {
+     "bits": 3,
+     "shape": [
+      5120,
+      6144
+     ],
+     "gptq_loss": 299729.1875,
+     "sec": 6.1
+    },
+    "mlp.gate_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 5429908.0,
+     "sec": 18.4
+    },
+    "mlp.down_proj": {
+     "bits": 3,
+     "shape": [
+      5120,
+      17408
+     ],
+     "gptq_loss": 519774.3125,
+     "sec": 1317.3
+    },
+    "mlp.up_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 6156648.0,
+     "sec": 15.8
+    }
+   }
+  },
+  "49": {
+   "rel_out_err": 0.05783240124583244,
+   "sec": 360.6,
+   "linears": {
+    "linear_attn.in_proj_qkv": {
+     "bits": 3,
+     "shape": [
+      10240,
+      5120
+     ],
+     "gptq_loss": 9063268.0,
+     "sec": 8.7
+    },
+    "linear_attn.in_proj_z": {
+     "bits": 3,
+     "shape": [
+      6144,
+      5120
+     ],
+     "gptq_loss": 3988484.5,
+     "sec": 5.5
+    },
+    "linear_attn.in_proj_b": {
+     "bits": 8,
+     "shape": [
+      48,
+      5120
+     ],
+     "gptq_loss": 17.420284271240234,
+     "sec": 0.8
+    },
+    "linear_attn.in_proj_a": {
+     "bits": 8,
+     "shape": [
+      48,
+      5120
+     ],
+     "gptq_loss": 36.5784912109375,
+     "sec": 0.7
+    },
+    "linear_attn.out_proj": {
+     "bits": 3,
+     "shape": [
+      5120,
+      6144
+     ],
+     "gptq_loss": 402808.4375,
+     "sec": 6.6
+    },
+    "mlp.gate_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 5853946.0,
+     "sec": 18.9
+    },
+    "mlp.down_proj": {
+     "bits": 3,
+     "shape": [
+      5120,
+      17408
+     ],
+     "gptq_loss": 667056.9375,
+     "sec": 55.5
+    },
+    "mlp.up_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 6617268.5,
+     "sec": 13.5
+    }
+   }
+  },
+  "50": {
+   "rel_out_err": 0.06679578870534897,
+   "sec": 2792.0,
+   "linears": {
+    "linear_attn.in_proj_qkv": {
+     "bits": 3,
+     "shape": [
+      10240,
+      5120
+     ],
+     "gptq_loss": 9304300.0,
+     "sec": 1622.2
+    },
+    "linear_attn.in_proj_z": {
+     "bits": 3,
+     "shape": [
+      6144,
+      5120
+     ],
+     "gptq_loss": 4340150.0,
+     "sec": 4.1
+    },
+    "linear_attn.in_proj_b": {
+     "bits": 8,
+     "shape": [
+      48,
+      5120
+     ],
+     "gptq_loss": 17.91577911376953,
+     "sec": 0.6
+    },
+    "linear_attn.in_proj_a": {
+     "bits": 8,
+     "shape": [
+      48,
+      5120
+     ],
+     "gptq_loss": 42.97698211669922,
+     "sec": 0.7
+    },
+    "linear_attn.out_proj": {
+     "bits": 3,
+     "shape": [
+      5120,
+      6144
+     ],
+     "gptq_loss": 586549.1875,
+     "sec": 6.4
+    },
+    "mlp.gate_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 6999938.0,
+     "sec": 20.6
+    },
+    "mlp.down_proj": {
+     "bits": 3,
+     "shape": [
+      5120,
+      17408
+     ],
+     "gptq_loss": 1151045.625,
+     "sec": 596.6
+    },
+    "mlp.up_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 7564874.0,
+     "sec": 15.2
+    }
+   }
+  },
+  "51": {
+   "rel_out_err": 0.057948943227529526,
+   "sec": 3898.7,
+   "linears": {
+    "self_attn.q_proj": {
+     "bits": 4,
+     "shape": [
+      12288,
+      5120
+     ],
+     "gptq_loss": 2466882.5,
+     "sec": 8.8
+    },
+    "self_attn.k_proj": {
+     "bits": 4,
+     "shape": [
+      1024,
+      5120
+     ],
+     "gptq_loss": 251805.3125,
+     "sec": 1.5
+    },
+    "self_attn.v_proj": {
+     "bits": 4,
+     "shape": [
+      1024,
+      5120
+     ],
+     "gptq_loss": 561626.625,
+     "sec": 1.3
+    },
+    "self_attn.o_proj": {
+     "bits": 4,
+     "shape": [
+      5120,
+      6144
+     ],
+     "gptq_loss": 181731.21875,
+     "sec": 5.9
+    },
+    "mlp.gate_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 7752169.0,
+     "sec": 21.0
+    },
+    "mlp.down_proj": {
+     "bits": 3,
+     "shape": [
+      5120,
+      17408
+     ],
+     "gptq_loss": 1433902.5,
+     "sec": 1330.1
+    },
+    "mlp.up_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 8623054.0,
+     "sec": 15.8
+    }
+   }
+  },
+  "52": {
+   "rel_out_err": 0.060367412865161896,
+   "sec": 3801.4,
+   "linears": {
+    "linear_attn.in_proj_qkv": {
+     "bits": 3,
+     "shape": [
+      10240,
+      5120
+     ],
+     "gptq_loss": 14070782.0,
+     "sec": 13.4
+    },
+    "linear_attn.in_proj_z": {
+     "bits": 3,
+     "shape": [
+      6144,
+      5120
+     ],
+     "gptq_loss": 6534263.0,
+     "sec": 6.7
+    },
+    "linear_attn.in_proj_b": {
+     "bits": 8,
+     "shape": [
+      48,
+      5120
+     ],
+     "gptq_loss": 26.218236923217773,
+     "sec": 0.9
+    },
+    "linear_attn.in_proj_a": {
+     "bits": 8,
+     "shape": [
+      48,
+      5120
+     ],
+     "gptq_loss": 64.95403289794922,
+     "sec": 0.8
+    },
+    "linear_attn.out_proj": {
+     "bits": 3,
+     "shape": [
+      5120,
+      6144
+     ],
+     "gptq_loss": 878592.75,
+     "sec": 6.8
+    },
+    "mlp.gate_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 9544238.0,
+     "sec": 1672.8
+    },
+    "mlp.down_proj": {
+     "bits": 3,
+     "shape": [
+      5120,
+      17408
+     ],
+     "gptq_loss": 1475205.5,
+     "sec": 72.8
+    },
+    "mlp.up_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 9283609.0,
+     "sec": 13.1
+    }
+   }
+  },
+  "53": {
+   "rel_out_err": 0.05819568783044815,
+   "sec": 5628.5,
+   "linears": {
+    "linear_attn.in_proj_qkv": {
+     "bits": 3,
+     "shape": [
+      10240,
+      5120
+     ],
+     "gptq_loss": 14000373.0,
+     "sec": 8.8
+    },
+    "linear_attn.in_proj_z": {
+     "bits": 3,
+     "shape": [
+      6144,
+      5120
+     ],
+     "gptq_loss": 6978453.0,
+     "sec": 6.8
+    },
+    "linear_attn.in_proj_b": {
+     "bits": 8,
+     "shape": [
+      48,
+      5120
+     ],
+     "gptq_loss": 31.323223114013672,
+     "sec": 0.7
+    },
+    "linear_attn.in_proj_a": {
+     "bits": 8,
+     "shape": [
+      48,
+      5120
+     ],
+     "gptq_loss": 75.48405456542969,
+     "sec": 0.7
+    },
+    "linear_attn.out_proj": {
+     "bits": 3,
+     "shape": [
+      5120,
+      6144
+     ],
+     "gptq_loss": 912364.5625,
+     "sec": 6.9
+    },
+    "mlp.gate_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 10757810.0,
+     "sec": 18.6
+    },
+    "mlp.down_proj": {
+     "bits": 3,
+     "shape": [
+      5120,
+      17408
+     ],
+     "gptq_loss": 1667288.25,
+     "sec": 183.9
+    },
+    "mlp.up_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 9954534.0,
+     "sec": 1150.2
+    }
+   }
+  },
+  "54": {
+   "rel_out_err": 0.05725245922803879,
+   "sec": 2736.6,
+   "linears": {
+    "linear_attn.in_proj_qkv": {
+     "bits": 3,
+     "shape": [
+      10240,
+      5120
+     ],
+     "gptq_loss": 13734287.0,
+     "sec": 14.6
+    },
+    "linear_attn.in_proj_z": {
+     "bits": 3,
+     "shape": [
+      6144,
+      5120
+     ],
+     "gptq_loss": 7603934.5,
+     "sec": 6.3
+    },
+    "linear_attn.in_proj_b": {
+     "bits": 8,
+     "shape": [
+      48,
+      5120
+     ],
+     "gptq_loss": 28.53900146484375,
+     "sec": 0.5
+    },
+    "linear_attn.in_proj_a": {
+     "bits": 8,
+     "shape": [
+      48,
+      5120
+     ],
+     "gptq_loss": 76.64434814453125,
+     "sec": 0.4
+    },
+    "linear_attn.out_proj": {
+     "bits": 3,
+     "shape": [
+      5120,
+      6144
+     ],
+     "gptq_loss": 874584.4375,
+     "sec": 162.8
+    },
+    "mlp.gate_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 13755126.0,
+     "sec": 15.9
+    },
+    "mlp.down_proj": {
+     "bits": 3,
+     "shape": [
+      5120,
+      17408
+     ],
+     "gptq_loss": 2408621.0,
+     "sec": 638.2
+    },
+    "mlp.up_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 12007398.0,
+     "sec": 17.4
+    }
+   }
+  },
+  "55": {
+   "rel_out_err": 0.047552112489938736,
+   "sec": 259.8,
+   "linears": {
+    "self_attn.q_proj": {
+     "bits": 4,
+     "shape": [
+      12288,
+      5120
+     ],
+     "gptq_loss": 3308370.25,
+     "sec": 8.0
+    },
+    "self_attn.k_proj": {
+     "bits": 4,
+     "shape": [
+      1024,
+      5120
+     ],
+     "gptq_loss": 340870.28125,
+     "sec": 1.2
+    },
+    "self_attn.v_proj": {
+     "bits": 4,
+     "shape": [
+      1024,
+      5120
+     ],
+     "gptq_loss": 750758.25,
+     "sec": 1.3
+    },
+    "self_attn.o_proj": {
+     "bits": 4,
+     "shape": [
+      5120,
+      6144
+     ],
+     "gptq_loss": 169655.984375,
+     "sec": 5.7
+    },
+    "mlp.gate_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 13306578.0,
+     "sec": 15.6
+    },
+    "mlp.down_proj": {
+     "bits": 3,
+     "shape": [
+      5120,
+      17408
+     ],
+     "gptq_loss": 2131471.5,
+     "sec": 41.7
+    },
+    "mlp.up_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 12061072.0,
+     "sec": 57.4
+    }
+   }
+  },
+  "56": {
+   "rel_out_err": 0.05148699879646301,
+   "sec": 278.3,
+   "linears": {
+    "linear_attn.in_proj_qkv": {
+     "bits": 3,
+     "shape": [
+      10240,
+      5120
+     ],
+     "gptq_loss": 16325240.0,
+     "sec": 8.8
+    },
+    "linear_attn.in_proj_z": {
+     "bits": 3,
+     "shape": [
+      6144,
+      5120
+     ],
+     "gptq_loss": 8364513.0,
+     "sec": 5.6
+    },
+    "linear_attn.in_proj_b": {
+     "bits": 8,
+     "shape": [
+      48,
+      5120
+     ],
+     "gptq_loss": 40.63355255126953,
+     "sec": 0.8
+    },
+    "linear_attn.in_proj_a": {
+     "bits": 8,
+     "shape": [
+      48,
+      5120
+     ],
+     "gptq_loss": 101.86213684082031,
+     "sec": 1.1
+    },
+    "linear_attn.out_proj": {
+     "bits": 3,
+     "shape": [
+      5120,
+      6144
+     ],
+     "gptq_loss": 1210678.5,
+     "sec": 7.1
+    },
+    "mlp.gate_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 14904272.0,
+     "sec": 20.0
+    },
+    "mlp.down_proj": {
+     "bits": 3,
+     "shape": [
+      5120,
+      17408
+     ],
+     "gptq_loss": 2071671.5,
+     "sec": 45.2
+    },
+    "mlp.up_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 13115230.0,
+     "sec": 26.6
+    }
+   }
+  },
+  "57": {
+   "rel_out_err": 0.04970167949795723,
+   "sec": 355.1,
+   "linears": {
+    "linear_attn.in_proj_qkv": {
+     "bits": 3,
+     "shape": [
+      10240,
+      5120
+     ],
+     "gptq_loss": 17264006.0,
+     "sec": 7.9
+    },
+    "linear_attn.in_proj_z": {
+     "bits": 3,
+     "shape": [
+      6144,
+      5120
+     ],
+     "gptq_loss": 8887628.0,
+     "sec": 5.5
+    },
+    "linear_attn.in_proj_b": {
+     "bits": 8,
+     "shape": [
+      48,
+      5120
+     ],
+     "gptq_loss": 41.30805587768555,
+     "sec": 0.8
+    },
+    "linear_attn.in_proj_a": {
+     "bits": 8,
+     "shape": [
+      48,
+      5120
+     ],
+     "gptq_loss": 99.5390396118164,
+     "sec": 0.8
+    },
+    "linear_attn.out_proj": {
+     "bits": 3,
+     "shape": [
+      5120,
+      6144
+     ],
+     "gptq_loss": 1158571.75,
+     "sec": 6.7
+    },
+    "mlp.gate_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 17508476.0,
+     "sec": 18.6
+    },
+    "mlp.down_proj": {
+     "bits": 3,
+     "shape": [
+      5120,
+      17408
+     ],
+     "gptq_loss": 2256700.0,
+     "sec": 42.6
+    },
+    "mlp.up_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 15130082.0,
+     "sec": 21.4
+    }
+   }
+  },
+  "58": {
+   "rel_out_err": 0.05239355191588402,
+   "sec": 437.4,
+   "linears": {
+    "linear_attn.in_proj_qkv": {
+     "bits": 3,
+     "shape": [
+      10240,
+      5120
+     ],
+     "gptq_loss": 16615030.0,
+     "sec": 217.7
+    },
+    "linear_attn.in_proj_z": {
+     "bits": 3,
+     "shape": [
+      6144,
+      5120
+     ],
+     "gptq_loss": 9407114.0,
+     "sec": 4.5
+    },
+    "linear_attn.in_proj_b": {
+     "bits": 8,
+     "shape": [
+      48,
+      5120
+     ],
+     "gptq_loss": 40.82777404785156,
+     "sec": 0.7
+    },
+    "linear_attn.in_proj_a": {
+     "bits": 8,
+     "shape": [
+      48,
+      5120
+     ],
+     "gptq_loss": 108.99845886230469,
+     "sec": 0.7
+    },
+    "linear_attn.out_proj": {
+     "bits": 3,
+     "shape": [
+      5120,
+      6144
+     ],
+     "gptq_loss": 1285347.0,
+     "sec": 6.2
+    },
+    "mlp.gate_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 20444278.0,
+     "sec": 48.8
+    },
+    "mlp.down_proj": {
+     "bits": 3,
+     "shape": [
+      5120,
+      17408
+     ],
+     "gptq_loss": 3055582.0,
+     "sec": 29.9
+    },
+    "mlp.up_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 17641162.0,
+     "sec": 10.4
+    }
+   }
+  },
+  "59": {
+   "rel_out_err": 0.04953065142035484,
+   "sec": 104.6,
+   "linears": {
+    "self_attn.q_proj": {
+     "bits": 4,
+     "shape": [
+      12288,
+      5120
+     ],
+     "gptq_loss": 3997595.5,
+     "sec": 7.2
+    },
+    "self_attn.k_proj": {
+     "bits": 4,
+     "shape": [
+      1024,
+      5120
+     ],
+     "gptq_loss": 432367.53125,
+     "sec": 1.0
+    },
+    "self_attn.v_proj": {
+     "bits": 4,
+     "shape": [
+      1024,
+      5120
+     ],
+     "gptq_loss": 1554177.25,
+     "sec": 0.9
+    },
+    "self_attn.o_proj": {
+     "bits": 4,
+     "shape": [
+      5120,
+      6144
+     ],
+     "gptq_loss": 503779.1875,
+     "sec": 3.8
+    },
+    "mlp.gate_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 20235204.0,
+     "sec": 11.3
+    },
+    "mlp.down_proj": {
+     "bits": 3,
+     "shape": [
+      5120,
+      17408
+     ],
+     "gptq_loss": 3828812.5,
+     "sec": 26.1
+    },
+    "mlp.up_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 17941496.0,
+     "sec": 9.9
+    }
+   }
+  },
+  "60": {
+   "rel_out_err": 0.0546395517885685,
+   "sec": 109.4,
+   "linears": {
+    "linear_attn.in_proj_qkv": {
+     "bits": 3,
+     "shape": [
+      10240,
+      5120
+     ],
+     "gptq_loss": 20682900.0,
+     "sec": 7.5
+    },
+    "linear_attn.in_proj_z": {
+     "bits": 3,
+     "shape": [
+      6144,
+      5120
+     ],
+     "gptq_loss": 10148242.0,
+     "sec": 3.8
+    },
+    "linear_attn.in_proj_b": {
+     "bits": 8,
+     "shape": [
+      48,
+      5120
+     ],
+     "gptq_loss": 34.63732147216797,
+     "sec": 0.4
+    },
+    "linear_attn.in_proj_a": {
+     "bits": 8,
+     "shape": [
+      48,
+      5120
+     ],
+     "gptq_loss": 114.15794372558594,
+     "sec": 0.4
+    },
+    "linear_attn.out_proj": {
+     "bits": 3,
+     "shape": [
+      5120,
+      6144
+     ],
+     "gptq_loss": 2869759.0,
+     "sec": 3.9
+    },
+    "mlp.gate_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 20276992.0,
+     "sec": 10.8
+    },
+    "mlp.down_proj": {
+     "bits": 3,
+     "shape": [
+      5120,
+      17408
+     ],
+     "gptq_loss": 4778938.5,
+     "sec": 25.1
+    },
+    "mlp.up_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 18276198.0,
+     "sec": 9.7
+    }
+   }
+  },
+  "61": {
+   "rel_out_err": 0.05431496351957321,
+   "sec": 107.3,
+   "linears": {
+    "linear_attn.in_proj_qkv": {
+     "bits": 3,
+     "shape": [
+      10240,
+      5120
+     ],
+     "gptq_loss": 15121010.0,
+     "sec": 7.8
+    },
+    "linear_attn.in_proj_z": {
+     "bits": 3,
+     "shape": [
+      6144,
+      5120
+     ],
+     "gptq_loss": 8950112.0,
+     "sec": 4.0
+    },
+    "linear_attn.in_proj_b": {
+     "bits": 8,
+     "shape": [
+      48,
+      5120
+     ],
+     "gptq_loss": 38.405487060546875,
+     "sec": 0.4
+    },
+    "linear_attn.in_proj_a": {
+     "bits": 8,
+     "shape": [
+      48,
+      5120
+     ],
+     "gptq_loss": 120.57740783691406,
+     "sec": 0.4
+    },
+    "linear_attn.out_proj": {
+     "bits": 3,
+     "shape": [
+      5120,
+      6144
+     ],
+     "gptq_loss": 2758551.5,
+     "sec": 4.2
+    },
+    "mlp.gate_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 21627396.0,
+     "sec": 10.9
+    },
+    "mlp.down_proj": {
+     "bits": 3,
+     "shape": [
+      5120,
+      17408
+     ],
+     "gptq_loss": 6321215.0,
+     "sec": 25.8
+    },
+    "mlp.up_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 19669024.0,
+     "sec": 10.2
+    }
+   }
+  },
+  "62": {
+   "rel_out_err": 0.06354904174804688,
+   "sec": 106.0,
+   "linears": {
+    "linear_attn.in_proj_qkv": {
+     "bits": 3,
+     "shape": [
+      10240,
+      5120
+     ],
+     "gptq_loss": 16524678.0,
+     "sec": 8.6
+    },
+    "linear_attn.in_proj_z": {
+     "bits": 3,
+     "shape": [
+      6144,
+      5120
+     ],
+     "gptq_loss": 8910156.0,
+     "sec": 3.9
+    },
+    "linear_attn.in_proj_b": {
+     "bits": 8,
+     "shape": [
+      48,
+      5120
+     ],
+     "gptq_loss": 30.76984405517578,
+     "sec": 0.4
+    },
+    "linear_attn.in_proj_a": {
+     "bits": 8,
+     "shape": [
+      48,
+      5120
+     ],
+     "gptq_loss": 112.821044921875,
+     "sec": 0.4
+    },
+    "linear_attn.out_proj": {
+     "bits": 3,
+     "shape": [
+      5120,
+      6144
+     ],
+     "gptq_loss": 6460619.0,
+     "sec": 4.0
+    },
+    "mlp.gate_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 19735948.0,
+     "sec": 10.8
+    },
+    "mlp.down_proj": {
+     "bits": 3,
+     "shape": [
+      5120,
+      17408
+     ],
+     "gptq_loss": 9678257.0,
+     "sec": 25.0
+    },
+    "mlp.up_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 18210530.0,
+     "sec": 10.1
+    }
+   }
+  },
+  "63": {
+   "rel_out_err": 0.0492318719625473,
+   "sec": 101.9,
+   "linears": {
+    "self_attn.q_proj": {
+     "bits": 4,
+     "shape": [
+      12288,
+      5120
+     ],
+     "gptq_loss": 3494921.5,
+     "sec": 7.1
+    },
+    "self_attn.k_proj": {
+     "bits": 4,
+     "shape": [
+      1024,
+      5120
+     ],
+     "gptq_loss": 390840.1875,
+     "sec": 0.9
+    },
+    "self_attn.v_proj": {
+     "bits": 4,
+     "shape": [
+      1024,
+      5120
+     ],
+     "gptq_loss": 1207264.375,
+     "sec": 0.9
+    },
+    "self_attn.o_proj": {
+     "bits": 4,
+     "shape": [
+      5120,
+      6144
+     ],
+     "gptq_loss": 1362814.25,
+     "sec": 4.0
+    },
+    "mlp.gate_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 16596638.0,
+     "sec": 10.9
+    },
+    "mlp.down_proj": {
+     "bits": 3,
+     "shape": [
+      5120,
+      17408
+     ],
+     "gptq_loss": 21172528.0,
+     "sec": 24.4
+    },
+    "mlp.up_proj": {
+     "bits": 3,
+     "shape": [
+      17408,
+      5120
+     ],
+     "gptq_loss": 14907986.0,
+     "sec": 10.0
+    }
+   }
+  }
+ },
+ "quant": {
+  "language_model.model.embed_tokens": {
+   "bits": 4,
+   "group_size": 64
+  },
+  "language_model.model.layers.0.linear_attn.in_proj_qkv": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.0.linear_attn.in_proj_z": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.0.linear_attn.in_proj_b": {
+   "bits": 8,
+   "group_size": 64
+  },
+  "language_model.model.layers.0.linear_attn.in_proj_a": {
+   "bits": 8,
+   "group_size": 64
+  },
+  "language_model.model.layers.0.linear_attn.out_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.0.mlp.gate_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.0.mlp.down_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.0.mlp.up_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.1.linear_attn.in_proj_qkv": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.1.linear_attn.in_proj_z": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.1.linear_attn.in_proj_b": {
+   "bits": 8,
+   "group_size": 64
+  },
+  "language_model.model.layers.1.linear_attn.in_proj_a": {
+   "bits": 8,
+   "group_size": 64
+  },
+  "language_model.model.layers.1.linear_attn.out_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.1.mlp.gate_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.1.mlp.down_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.1.mlp.up_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.2.linear_attn.in_proj_qkv": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.2.linear_attn.in_proj_z": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.2.linear_attn.in_proj_b": {
+   "bits": 8,
+   "group_size": 64
+  },
+  "language_model.model.layers.2.linear_attn.in_proj_a": {
+   "bits": 8,
+   "group_size": 64
+  },
+  "language_model.model.layers.2.linear_attn.out_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.2.mlp.gate_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.2.mlp.down_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.2.mlp.up_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.3.self_attn.q_proj": {
+   "bits": 4,
+   "group_size": 64
+  },
+  "language_model.model.layers.3.self_attn.k_proj": {
+   "bits": 4,
+   "group_size": 64
+  },
+  "language_model.model.layers.3.self_attn.v_proj": {
+   "bits": 4,
+   "group_size": 64
+  },
+  "language_model.model.layers.3.self_attn.o_proj": {
+   "bits": 4,
+   "group_size": 64
+  },
+  "language_model.model.layers.3.mlp.gate_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.3.mlp.down_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.3.mlp.up_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.4.linear_attn.in_proj_qkv": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.4.linear_attn.in_proj_z": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.4.linear_attn.in_proj_b": {
+   "bits": 8,
+   "group_size": 64
+  },
+  "language_model.model.layers.4.linear_attn.in_proj_a": {
+   "bits": 8,
+   "group_size": 64
+  },
+  "language_model.model.layers.4.linear_attn.out_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.4.mlp.gate_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.4.mlp.down_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.4.mlp.up_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.5.linear_attn.in_proj_qkv": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.5.linear_attn.in_proj_z": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.5.linear_attn.in_proj_b": {
+   "bits": 8,
+   "group_size": 64
+  },
+  "language_model.model.layers.5.linear_attn.in_proj_a": {
+   "bits": 8,
+   "group_size": 64
+  },
+  "language_model.model.layers.5.linear_attn.out_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.5.mlp.gate_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.5.mlp.down_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.5.mlp.up_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.6.linear_attn.in_proj_qkv": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.6.linear_attn.in_proj_z": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.6.linear_attn.in_proj_b": {
+   "bits": 8,
+   "group_size": 64
+  },
+  "language_model.model.layers.6.linear_attn.in_proj_a": {
+   "bits": 8,
+   "group_size": 64
+  },
+  "language_model.model.layers.6.linear_attn.out_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.6.mlp.gate_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.6.mlp.down_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.6.mlp.up_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.7.self_attn.q_proj": {
+   "bits": 4,
+   "group_size": 64
+  },
+  "language_model.model.layers.7.self_attn.k_proj": {
+   "bits": 4,
+   "group_size": 64
+  },
+  "language_model.model.layers.7.self_attn.v_proj": {
+   "bits": 4,
+   "group_size": 64
+  },
+  "language_model.model.layers.7.self_attn.o_proj": {
+   "bits": 4,
+   "group_size": 64
+  },
+  "language_model.model.layers.7.mlp.gate_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.7.mlp.down_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.7.mlp.up_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.8.linear_attn.in_proj_qkv": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.8.linear_attn.in_proj_z": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.8.linear_attn.in_proj_b": {
+   "bits": 8,
+   "group_size": 64
+  },
+  "language_model.model.layers.8.linear_attn.in_proj_a": {
+   "bits": 8,
+   "group_size": 64
+  },
+  "language_model.model.layers.8.linear_attn.out_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.8.mlp.gate_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.8.mlp.down_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.8.mlp.up_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.9.linear_attn.in_proj_qkv": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.9.linear_attn.in_proj_z": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.9.linear_attn.in_proj_b": {
+   "bits": 8,
+   "group_size": 64
+  },
+  "language_model.model.layers.9.linear_attn.in_proj_a": {
+   "bits": 8,
+   "group_size": 64
+  },
+  "language_model.model.layers.9.linear_attn.out_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.9.mlp.gate_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.9.mlp.down_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.9.mlp.up_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.10.linear_attn.in_proj_qkv": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.10.linear_attn.in_proj_z": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.10.linear_attn.in_proj_b": {
+   "bits": 8,
+   "group_size": 64
+  },
+  "language_model.model.layers.10.linear_attn.in_proj_a": {
+   "bits": 8,
+   "group_size": 64
+  },
+  "language_model.model.layers.10.linear_attn.out_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.10.mlp.gate_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.10.mlp.down_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.10.mlp.up_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.11.self_attn.q_proj": {
+   "bits": 4,
+   "group_size": 64
+  },
+  "language_model.model.layers.11.self_attn.k_proj": {
+   "bits": 4,
+   "group_size": 64
+  },
+  "language_model.model.layers.11.self_attn.v_proj": {
+   "bits": 4,
+   "group_size": 64
+  },
+  "language_model.model.layers.11.self_attn.o_proj": {
+   "bits": 4,
+   "group_size": 64
+  },
+  "language_model.model.layers.11.mlp.gate_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.11.mlp.down_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.11.mlp.up_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.12.linear_attn.in_proj_qkv": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.12.linear_attn.in_proj_z": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.12.linear_attn.in_proj_b": {
+   "bits": 8,
+   "group_size": 64
+  },
+  "language_model.model.layers.12.linear_attn.in_proj_a": {
+   "bits": 8,
+   "group_size": 64
+  },
+  "language_model.model.layers.12.linear_attn.out_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.12.mlp.gate_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.12.mlp.down_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.12.mlp.up_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.13.linear_attn.in_proj_qkv": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.13.linear_attn.in_proj_z": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.13.linear_attn.in_proj_b": {
+   "bits": 8,
+   "group_size": 64
+  },
+  "language_model.model.layers.13.linear_attn.in_proj_a": {
+   "bits": 8,
+   "group_size": 64
+  },
+  "language_model.model.layers.13.linear_attn.out_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.13.mlp.gate_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.13.mlp.down_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.13.mlp.up_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.14.linear_attn.in_proj_qkv": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.14.linear_attn.in_proj_z": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.14.linear_attn.in_proj_b": {
+   "bits": 8,
+   "group_size": 64
+  },
+  "language_model.model.layers.14.linear_attn.in_proj_a": {
+   "bits": 8,
+   "group_size": 64
+  },
+  "language_model.model.layers.14.linear_attn.out_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.14.mlp.gate_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.14.mlp.down_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.14.mlp.up_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.15.self_attn.q_proj": {
+   "bits": 4,
+   "group_size": 64
+  },
+  "language_model.model.layers.15.self_attn.k_proj": {
+   "bits": 4,
+   "group_size": 64
+  },
+  "language_model.model.layers.15.self_attn.v_proj": {
+   "bits": 4,
+   "group_size": 64
+  },
+  "language_model.model.layers.15.self_attn.o_proj": {
+   "bits": 4,
+   "group_size": 64
+  },
+  "language_model.model.layers.15.mlp.gate_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.15.mlp.down_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.15.mlp.up_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.16.linear_attn.in_proj_qkv": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.16.linear_attn.in_proj_z": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.16.linear_attn.in_proj_b": {
+   "bits": 8,
+   "group_size": 64
+  },
+  "language_model.model.layers.16.linear_attn.in_proj_a": {
+   "bits": 8,
+   "group_size": 64
+  },
+  "language_model.model.layers.16.linear_attn.out_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.16.mlp.gate_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.16.mlp.down_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.16.mlp.up_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.17.linear_attn.in_proj_qkv": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.17.linear_attn.in_proj_z": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.17.linear_attn.in_proj_b": {
+   "bits": 8,
+   "group_size": 64
+  },
+  "language_model.model.layers.17.linear_attn.in_proj_a": {
+   "bits": 8,
+   "group_size": 64
+  },
+  "language_model.model.layers.17.linear_attn.out_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.17.mlp.gate_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.17.mlp.down_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.17.mlp.up_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.18.linear_attn.in_proj_qkv": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.18.linear_attn.in_proj_z": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.18.linear_attn.in_proj_b": {
+   "bits": 8,
+   "group_size": 64
+  },
+  "language_model.model.layers.18.linear_attn.in_proj_a": {
+   "bits": 8,
+   "group_size": 64
+  },
+  "language_model.model.layers.18.linear_attn.out_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.18.mlp.gate_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.18.mlp.down_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.18.mlp.up_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.19.self_attn.q_proj": {
+   "bits": 4,
+   "group_size": 64
+  },
+  "language_model.model.layers.19.self_attn.k_proj": {
+   "bits": 4,
+   "group_size": 64
+  },
+  "language_model.model.layers.19.self_attn.v_proj": {
+   "bits": 4,
+   "group_size": 64
+  },
+  "language_model.model.layers.19.self_attn.o_proj": {
+   "bits": 4,
+   "group_size": 64
+  },
+  "language_model.model.layers.19.mlp.gate_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.19.mlp.down_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.19.mlp.up_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.20.linear_attn.in_proj_qkv": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.20.linear_attn.in_proj_z": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.20.linear_attn.in_proj_b": {
+   "bits": 8,
+   "group_size": 64
+  },
+  "language_model.model.layers.20.linear_attn.in_proj_a": {
+   "bits": 8,
+   "group_size": 64
+  },
+  "language_model.model.layers.20.linear_attn.out_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.20.mlp.gate_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.20.mlp.down_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.20.mlp.up_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.21.linear_attn.in_proj_qkv": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.21.linear_attn.in_proj_z": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.21.linear_attn.in_proj_b": {
+   "bits": 8,
+   "group_size": 64
+  },
+  "language_model.model.layers.21.linear_attn.in_proj_a": {
+   "bits": 8,
+   "group_size": 64
+  },
+  "language_model.model.layers.21.linear_attn.out_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.21.mlp.gate_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.21.mlp.down_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.21.mlp.up_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.22.linear_attn.in_proj_qkv": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.22.linear_attn.in_proj_z": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.22.linear_attn.in_proj_b": {
+   "bits": 8,
+   "group_size": 64
+  },
+  "language_model.model.layers.22.linear_attn.in_proj_a": {
+   "bits": 8,
+   "group_size": 64
+  },
+  "language_model.model.layers.22.linear_attn.out_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.22.mlp.gate_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.22.mlp.down_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.22.mlp.up_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.23.self_attn.q_proj": {
+   "bits": 4,
+   "group_size": 64
+  },
+  "language_model.model.layers.23.self_attn.k_proj": {
+   "bits": 4,
+   "group_size": 64
+  },
+  "language_model.model.layers.23.self_attn.v_proj": {
+   "bits": 4,
+   "group_size": 64
+  },
+  "language_model.model.layers.23.self_attn.o_proj": {
+   "bits": 4,
+   "group_size": 64
+  },
+  "language_model.model.layers.23.mlp.gate_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.23.mlp.down_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.23.mlp.up_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.24.linear_attn.in_proj_qkv": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.24.linear_attn.in_proj_z": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.24.linear_attn.in_proj_b": {
+   "bits": 8,
+   "group_size": 64
+  },
+  "language_model.model.layers.24.linear_attn.in_proj_a": {
+   "bits": 8,
+   "group_size": 64
+  },
+  "language_model.model.layers.24.linear_attn.out_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.24.mlp.gate_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.24.mlp.down_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.24.mlp.up_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.25.linear_attn.in_proj_qkv": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.25.linear_attn.in_proj_z": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.25.linear_attn.in_proj_b": {
+   "bits": 8,
+   "group_size": 64
+  },
+  "language_model.model.layers.25.linear_attn.in_proj_a": {
+   "bits": 8,
+   "group_size": 64
+  },
+  "language_model.model.layers.25.linear_attn.out_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.25.mlp.gate_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.25.mlp.down_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.25.mlp.up_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.26.linear_attn.in_proj_qkv": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.26.linear_attn.in_proj_z": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.26.linear_attn.in_proj_b": {
+   "bits": 8,
+   "group_size": 64
+  },
+  "language_model.model.layers.26.linear_attn.in_proj_a": {
+   "bits": 8,
+   "group_size": 64
+  },
+  "language_model.model.layers.26.linear_attn.out_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.26.mlp.gate_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.26.mlp.down_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.26.mlp.up_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.27.self_attn.q_proj": {
+   "bits": 4,
+   "group_size": 64
+  },
+  "language_model.model.layers.27.self_attn.k_proj": {
+   "bits": 4,
+   "group_size": 64
+  },
+  "language_model.model.layers.27.self_attn.v_proj": {
+   "bits": 4,
+   "group_size": 64
+  },
+  "language_model.model.layers.27.self_attn.o_proj": {
+   "bits": 4,
+   "group_size": 64
+  },
+  "language_model.model.layers.27.mlp.gate_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.27.mlp.down_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.27.mlp.up_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.28.linear_attn.in_proj_qkv": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.28.linear_attn.in_proj_z": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.28.linear_attn.in_proj_b": {
+   "bits": 8,
+   "group_size": 64
+  },
+  "language_model.model.layers.28.linear_attn.in_proj_a": {
+   "bits": 8,
+   "group_size": 64
+  },
+  "language_model.model.layers.28.linear_attn.out_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.28.mlp.gate_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.28.mlp.down_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.28.mlp.up_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.29.linear_attn.in_proj_qkv": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.29.linear_attn.in_proj_z": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.29.linear_attn.in_proj_b": {
+   "bits": 8,
+   "group_size": 64
+  },
+  "language_model.model.layers.29.linear_attn.in_proj_a": {
+   "bits": 8,
+   "group_size": 64
+  },
+  "language_model.model.layers.29.linear_attn.out_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.29.mlp.gate_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.29.mlp.down_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.29.mlp.up_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.30.linear_attn.in_proj_qkv": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.30.linear_attn.in_proj_z": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.30.linear_attn.in_proj_b": {
+   "bits": 8,
+   "group_size": 64
+  },
+  "language_model.model.layers.30.linear_attn.in_proj_a": {
+   "bits": 8,
+   "group_size": 64
+  },
+  "language_model.model.layers.30.linear_attn.out_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.30.mlp.gate_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.30.mlp.down_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.30.mlp.up_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.31.self_attn.q_proj": {
+   "bits": 4,
+   "group_size": 64
+  },
+  "language_model.model.layers.31.self_attn.k_proj": {
+   "bits": 4,
+   "group_size": 64
+  },
+  "language_model.model.layers.31.self_attn.v_proj": {
+   "bits": 4,
+   "group_size": 64
+  },
+  "language_model.model.layers.31.self_attn.o_proj": {
+   "bits": 4,
+   "group_size": 64
+  },
+  "language_model.model.layers.31.mlp.gate_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.31.mlp.down_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.31.mlp.up_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.32.linear_attn.in_proj_qkv": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.32.linear_attn.in_proj_z": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.32.linear_attn.in_proj_b": {
+   "bits": 8,
+   "group_size": 64
+  },
+  "language_model.model.layers.32.linear_attn.in_proj_a": {
+   "bits": 8,
+   "group_size": 64
+  },
+  "language_model.model.layers.32.linear_attn.out_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.32.mlp.gate_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.32.mlp.down_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.32.mlp.up_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.33.linear_attn.in_proj_qkv": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.33.linear_attn.in_proj_z": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.33.linear_attn.in_proj_b": {
+   "bits": 8,
+   "group_size": 64
+  },
+  "language_model.model.layers.33.linear_attn.in_proj_a": {
+   "bits": 8,
+   "group_size": 64
+  },
+  "language_model.model.layers.33.linear_attn.out_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.33.mlp.gate_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.33.mlp.down_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.33.mlp.up_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.34.linear_attn.in_proj_qkv": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.34.linear_attn.in_proj_z": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.34.linear_attn.in_proj_b": {
+   "bits": 8,
+   "group_size": 64
+  },
+  "language_model.model.layers.34.linear_attn.in_proj_a": {
+   "bits": 8,
+   "group_size": 64
+  },
+  "language_model.model.layers.34.linear_attn.out_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.34.mlp.gate_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.34.mlp.down_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.34.mlp.up_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.35.self_attn.q_proj": {
+   "bits": 4,
+   "group_size": 64
+  },
+  "language_model.model.layers.35.self_attn.k_proj": {
+   "bits": 4,
+   "group_size": 64
+  },
+  "language_model.model.layers.35.self_attn.v_proj": {
+   "bits": 4,
+   "group_size": 64
+  },
+  "language_model.model.layers.35.self_attn.o_proj": {
+   "bits": 4,
+   "group_size": 64
+  },
+  "language_model.model.layers.35.mlp.gate_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.35.mlp.down_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.35.mlp.up_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.36.linear_attn.in_proj_qkv": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.36.linear_attn.in_proj_z": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.36.linear_attn.in_proj_b": {
+   "bits": 8,
+   "group_size": 64
+  },
+  "language_model.model.layers.36.linear_attn.in_proj_a": {
+   "bits": 8,
+   "group_size": 64
+  },
+  "language_model.model.layers.36.linear_attn.out_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.36.mlp.gate_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.36.mlp.down_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.36.mlp.up_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.37.linear_attn.in_proj_qkv": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.37.linear_attn.in_proj_z": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.37.linear_attn.in_proj_b": {
+   "bits": 8,
+   "group_size": 64
+  },
+  "language_model.model.layers.37.linear_attn.in_proj_a": {
+   "bits": 8,
+   "group_size": 64
+  },
+  "language_model.model.layers.37.linear_attn.out_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.37.mlp.gate_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.37.mlp.down_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.37.mlp.up_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.38.linear_attn.in_proj_qkv": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.38.linear_attn.in_proj_z": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.38.linear_attn.in_proj_b": {
+   "bits": 8,
+   "group_size": 64
+  },
+  "language_model.model.layers.38.linear_attn.in_proj_a": {
+   "bits": 8,
+   "group_size": 64
+  },
+  "language_model.model.layers.38.linear_attn.out_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.38.mlp.gate_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.38.mlp.down_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.38.mlp.up_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.39.self_attn.q_proj": {
+   "bits": 4,
+   "group_size": 64
+  },
+  "language_model.model.layers.39.self_attn.k_proj": {
+   "bits": 4,
+   "group_size": 64
+  },
+  "language_model.model.layers.39.self_attn.v_proj": {
+   "bits": 4,
+   "group_size": 64
+  },
+  "language_model.model.layers.39.self_attn.o_proj": {
+   "bits": 4,
+   "group_size": 64
+  },
+  "language_model.model.layers.39.mlp.gate_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.39.mlp.down_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.39.mlp.up_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.40.linear_attn.in_proj_qkv": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.40.linear_attn.in_proj_z": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.40.linear_attn.in_proj_b": {
+   "bits": 8,
+   "group_size": 64
+  },
+  "language_model.model.layers.40.linear_attn.in_proj_a": {
+   "bits": 8,
+   "group_size": 64
+  },
+  "language_model.model.layers.40.linear_attn.out_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.40.mlp.gate_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.40.mlp.down_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.40.mlp.up_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.41.linear_attn.in_proj_qkv": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.41.linear_attn.in_proj_z": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.41.linear_attn.in_proj_b": {
+   "bits": 8,
+   "group_size": 64
+  },
+  "language_model.model.layers.41.linear_attn.in_proj_a": {
+   "bits": 8,
+   "group_size": 64
+  },
+  "language_model.model.layers.41.linear_attn.out_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.41.mlp.gate_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.41.mlp.down_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.41.mlp.up_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.42.linear_attn.in_proj_qkv": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.42.linear_attn.in_proj_z": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.42.linear_attn.in_proj_b": {
+   "bits": 8,
+   "group_size": 64
+  },
+  "language_model.model.layers.42.linear_attn.in_proj_a": {
+   "bits": 8,
+   "group_size": 64
+  },
+  "language_model.model.layers.42.linear_attn.out_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.42.mlp.gate_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.42.mlp.down_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.42.mlp.up_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.43.self_attn.q_proj": {
+   "bits": 4,
+   "group_size": 64
+  },
+  "language_model.model.layers.43.self_attn.k_proj": {
+   "bits": 4,
+   "group_size": 64
+  },
+  "language_model.model.layers.43.self_attn.v_proj": {
+   "bits": 4,
+   "group_size": 64
+  },
+  "language_model.model.layers.43.self_attn.o_proj": {
+   "bits": 4,
+   "group_size": 64
+  },
+  "language_model.model.layers.43.mlp.gate_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.43.mlp.down_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.43.mlp.up_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.44.linear_attn.in_proj_qkv": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.44.linear_attn.in_proj_z": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.44.linear_attn.in_proj_b": {
+   "bits": 8,
+   "group_size": 64
+  },
+  "language_model.model.layers.44.linear_attn.in_proj_a": {
+   "bits": 8,
+   "group_size": 64
+  },
+  "language_model.model.layers.44.linear_attn.out_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.44.mlp.gate_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.44.mlp.down_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.44.mlp.up_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.45.linear_attn.in_proj_qkv": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.45.linear_attn.in_proj_z": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.45.linear_attn.in_proj_b": {
+   "bits": 8,
+   "group_size": 64
+  },
+  "language_model.model.layers.45.linear_attn.in_proj_a": {
+   "bits": 8,
+   "group_size": 64
+  },
+  "language_model.model.layers.45.linear_attn.out_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.45.mlp.gate_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.45.mlp.down_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.45.mlp.up_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.46.linear_attn.in_proj_qkv": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.46.linear_attn.in_proj_z": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.46.linear_attn.in_proj_b": {
+   "bits": 8,
+   "group_size": 64
+  },
+  "language_model.model.layers.46.linear_attn.in_proj_a": {
+   "bits": 8,
+   "group_size": 64
+  },
+  "language_model.model.layers.46.linear_attn.out_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.46.mlp.gate_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.46.mlp.down_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.46.mlp.up_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.47.self_attn.q_proj": {
+   "bits": 4,
+   "group_size": 64
+  },
+  "language_model.model.layers.47.self_attn.k_proj": {
+   "bits": 4,
+   "group_size": 64
+  },
+  "language_model.model.layers.47.self_attn.v_proj": {
+   "bits": 4,
+   "group_size": 64
+  },
+  "language_model.model.layers.47.self_attn.o_proj": {
+   "bits": 4,
+   "group_size": 64
+  },
+  "language_model.model.layers.47.mlp.gate_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.47.mlp.down_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.47.mlp.up_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.48.linear_attn.in_proj_qkv": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.48.linear_attn.in_proj_z": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.48.linear_attn.in_proj_b": {
+   "bits": 8,
+   "group_size": 64
+  },
+  "language_model.model.layers.48.linear_attn.in_proj_a": {
+   "bits": 8,
+   "group_size": 64
+  },
+  "language_model.model.layers.48.linear_attn.out_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.48.mlp.gate_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.48.mlp.down_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.48.mlp.up_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.49.linear_attn.in_proj_qkv": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.49.linear_attn.in_proj_z": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.49.linear_attn.in_proj_b": {
+   "bits": 8,
+   "group_size": 64
+  },
+  "language_model.model.layers.49.linear_attn.in_proj_a": {
+   "bits": 8,
+   "group_size": 64
+  },
+  "language_model.model.layers.49.linear_attn.out_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.49.mlp.gate_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.49.mlp.down_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.49.mlp.up_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.50.linear_attn.in_proj_qkv": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.50.linear_attn.in_proj_z": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.50.linear_attn.in_proj_b": {
+   "bits": 8,
+   "group_size": 64
+  },
+  "language_model.model.layers.50.linear_attn.in_proj_a": {
+   "bits": 8,
+   "group_size": 64
+  },
+  "language_model.model.layers.50.linear_attn.out_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.50.mlp.gate_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.50.mlp.down_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.50.mlp.up_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.51.self_attn.q_proj": {
+   "bits": 4,
+   "group_size": 64
+  },
+  "language_model.model.layers.51.self_attn.k_proj": {
+   "bits": 4,
+   "group_size": 64
+  },
+  "language_model.model.layers.51.self_attn.v_proj": {
+   "bits": 4,
+   "group_size": 64
+  },
+  "language_model.model.layers.51.self_attn.o_proj": {
+   "bits": 4,
+   "group_size": 64
+  },
+  "language_model.model.layers.51.mlp.gate_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.51.mlp.down_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.51.mlp.up_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.52.linear_attn.in_proj_qkv": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.52.linear_attn.in_proj_z": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.52.linear_attn.in_proj_b": {
+   "bits": 8,
+   "group_size": 64
+  },
+  "language_model.model.layers.52.linear_attn.in_proj_a": {
+   "bits": 8,
+   "group_size": 64
+  },
+  "language_model.model.layers.52.linear_attn.out_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.52.mlp.gate_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.52.mlp.down_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.52.mlp.up_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.53.linear_attn.in_proj_qkv": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.53.linear_attn.in_proj_z": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.53.linear_attn.in_proj_b": {
+   "bits": 8,
+   "group_size": 64
+  },
+  "language_model.model.layers.53.linear_attn.in_proj_a": {
+   "bits": 8,
+   "group_size": 64
+  },
+  "language_model.model.layers.53.linear_attn.out_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.53.mlp.gate_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.53.mlp.down_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.53.mlp.up_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.54.linear_attn.in_proj_qkv": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.54.linear_attn.in_proj_z": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.54.linear_attn.in_proj_b": {
+   "bits": 8,
+   "group_size": 64
+  },
+  "language_model.model.layers.54.linear_attn.in_proj_a": {
+   "bits": 8,
+   "group_size": 64
+  },
+  "language_model.model.layers.54.linear_attn.out_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.54.mlp.gate_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.54.mlp.down_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.54.mlp.up_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.55.self_attn.q_proj": {
+   "bits": 4,
+   "group_size": 64
+  },
+  "language_model.model.layers.55.self_attn.k_proj": {
+   "bits": 4,
+   "group_size": 64
+  },
+  "language_model.model.layers.55.self_attn.v_proj": {
+   "bits": 4,
+   "group_size": 64
+  },
+  "language_model.model.layers.55.self_attn.o_proj": {
+   "bits": 4,
+   "group_size": 64
+  },
+  "language_model.model.layers.55.mlp.gate_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.55.mlp.down_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.55.mlp.up_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.56.linear_attn.in_proj_qkv": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.56.linear_attn.in_proj_z": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.56.linear_attn.in_proj_b": {
+   "bits": 8,
+   "group_size": 64
+  },
+  "language_model.model.layers.56.linear_attn.in_proj_a": {
+   "bits": 8,
+   "group_size": 64
+  },
+  "language_model.model.layers.56.linear_attn.out_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.56.mlp.gate_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.56.mlp.down_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.56.mlp.up_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.57.linear_attn.in_proj_qkv": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.57.linear_attn.in_proj_z": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.57.linear_attn.in_proj_b": {
+   "bits": 8,
+   "group_size": 64
+  },
+  "language_model.model.layers.57.linear_attn.in_proj_a": {
+   "bits": 8,
+   "group_size": 64
+  },
+  "language_model.model.layers.57.linear_attn.out_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.57.mlp.gate_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.57.mlp.down_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.57.mlp.up_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.58.linear_attn.in_proj_qkv": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.58.linear_attn.in_proj_z": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.58.linear_attn.in_proj_b": {
+   "bits": 8,
+   "group_size": 64
+  },
+  "language_model.model.layers.58.linear_attn.in_proj_a": {
+   "bits": 8,
+   "group_size": 64
+  },
+  "language_model.model.layers.58.linear_attn.out_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.58.mlp.gate_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.58.mlp.down_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.58.mlp.up_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.59.self_attn.q_proj": {
+   "bits": 4,
+   "group_size": 64
+  },
+  "language_model.model.layers.59.self_attn.k_proj": {
+   "bits": 4,
+   "group_size": 64
+  },
+  "language_model.model.layers.59.self_attn.v_proj": {
+   "bits": 4,
+   "group_size": 64
+  },
+  "language_model.model.layers.59.self_attn.o_proj": {
+   "bits": 4,
+   "group_size": 64
+  },
+  "language_model.model.layers.59.mlp.gate_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.59.mlp.down_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.59.mlp.up_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.60.linear_attn.in_proj_qkv": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.60.linear_attn.in_proj_z": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.60.linear_attn.in_proj_b": {
+   "bits": 8,
+   "group_size": 64
+  },
+  "language_model.model.layers.60.linear_attn.in_proj_a": {
+   "bits": 8,
+   "group_size": 64
+  },
+  "language_model.model.layers.60.linear_attn.out_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.60.mlp.gate_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.60.mlp.down_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.60.mlp.up_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.61.linear_attn.in_proj_qkv": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.61.linear_attn.in_proj_z": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.61.linear_attn.in_proj_b": {
+   "bits": 8,
+   "group_size": 64
+  },
+  "language_model.model.layers.61.linear_attn.in_proj_a": {
+   "bits": 8,
+   "group_size": 64
+  },
+  "language_model.model.layers.61.linear_attn.out_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.61.mlp.gate_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.61.mlp.down_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.61.mlp.up_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.62.linear_attn.in_proj_qkv": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.62.linear_attn.in_proj_z": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.62.linear_attn.in_proj_b": {
+   "bits": 8,
+   "group_size": 64
+  },
+  "language_model.model.layers.62.linear_attn.in_proj_a": {
+   "bits": 8,
+   "group_size": 64
+  },
+  "language_model.model.layers.62.linear_attn.out_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.62.mlp.gate_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.62.mlp.down_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.62.mlp.up_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.63.self_attn.q_proj": {
+   "bits": 4,
+   "group_size": 64
+  },
+  "language_model.model.layers.63.self_attn.k_proj": {
+   "bits": 4,
+   "group_size": 64
+  },
+  "language_model.model.layers.63.self_attn.v_proj": {
+   "bits": 4,
+   "group_size": 64
+  },
+  "language_model.model.layers.63.self_attn.o_proj": {
+   "bits": 4,
+   "group_size": 64
+  },
+  "language_model.model.layers.63.mlp.gate_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.63.mlp.down_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.model.layers.63.mlp.up_proj": {
+   "bits": 3,
+   "group_size": 64
+  },
+  "language_model.lm_head": {
+   "bits": 4,
+   "group_size": 64
+  }
+ },
+ "head_sec": 164.6
+}

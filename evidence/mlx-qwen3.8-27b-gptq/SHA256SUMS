@@ -1,0 +1,17 @@
+4576b231f185414737df346aa5023300ba9934dd328a9119152f5686ca0ebd52  ./logs/run27b_resume.log
+5cf34c41ee6a2e155e686a07e0c2491932300370c8beed2ab6c2238296dcc90d  ./logs/run27b.log
+1ad9ad56163ff18fe29f84b27394060cb19274723a4792bd675fcb594751c866  ./logs/suite.log
+65a05ddb380c0d48c42286f9c009cf7be782d5d3417759f023b0d2c01cdbedd4  ./RESULTS.md
+c408c344b883438a03a7737e6555d0acd3ae00fb1b850c0182d99d4ae470c5b1  ./results/arc/eval_Qwen3.8-27B-mlx-gptq-r12_0.4.12_arc_challenge
+7311a1f09155ef0c7443c4b6ee27abd7dc1f477d576cef0b2e62844c98500fb2  ./results/gsm/eval_Qwen3.8-27B-mlx-gptq-r12_0.4.12_gsm8k
+4c7a5328423d22a2996fb07c2adbb2858c4cd03b8f0227be5c69fbe4dc56afc6  ./results/hs/eval_Qwen3.8-27B-mlx-gptq-r12_0.4.12_hellaswag
+38202167f4a121fe8826af746c41f4472e18f3ed1a6d906ea0eb7aa2e8c345e4  ./results/mmlu/eval_Qwen3.8-27B-mlx-gptq-r12_0.4.12_mmlu
+48bc562fbdc5561fbe3033a5fe2d41e9e99324e0e09d22aac2fc25e1ac07bc80  ./results/quantization_report.json
+af794aa6bbfb9b5a69a79e5b90f87ac5c16532ea789c363afd58cdf633814494  ./results/wg/eval_Qwen3.8-27B-mlx-gptq-r12_0.4.12_winogrande
+8d163d969a7ab05eee42718a1fea059c9c263488281ba6b976240c28ea36b289  ./tools/eval_lowmem.py
+2d602b064fe8efd7d3d6f50c48779a651b972542c96e28df8d04d1e162080759  ./tools/eval_ppl.py
+27462d3eac064b893133e4fd5f2e6a14659540d4d616e035386472a9185a108b  ./tools/fidelity.py
+89a05cb4947ce492833aa5730d0079eb819d2d9e4c4f89f513731e7dab1714e3  ./tools/run_suite_lowmem.sh
+63872a257435c1532b8a3b29954be37f4633db94b8af554f1577d44adcf24924  ./tools/run_suite.sh
+15e96c61e6b1d00d39ceff574f5cc6dd61484df7613eecea3f3fa2fa519de6b9  ./tools/speed.py
+59ced6aafd45fe3114ea4fce799a4b5f43923b0d0f4533a3b5f857afbfd06cef  ./tools/stream_gptq.py

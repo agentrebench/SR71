@@ -1,0 +1,9 @@
+{
+    "winogrande": {
+        "name": "winogrande",
+        "alias": "winogrande",
+        "sample_len": 500,
+        "acc,none": 0.776,
+        "acc_stderr,none": 0.01866399446471086
+    }
+}
